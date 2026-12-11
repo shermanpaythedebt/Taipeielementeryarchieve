@@ -1,0 +1,15 @@
+﻿school_id,school_name,district,public_private,reason_category,reason_detail,source_url
+TP009,臺北市私立育達高級中等學校(小學部),松山區,私立,私立無學區,私立國小招生不受學區限制（以全市為招生範圍），官方115學年度學區CSV無此校列；地圖上不繪學區範圍,https://data.taipei/api/dataset/678c5215-f14a-47e3-92bd-da43f9d7c7a9/resource/4ebe14e0-5539-4b43-985c-d3a0a5b351c9/download
+TP031,臺北市私立復興實中(國小部),大安區,私立,私立無學區,私立國小招生不受學區限制（以全市為招生範圍），官方115學年度學區CSV無此校列；地圖上不繪學區範圍,https://data.taipei/api/dataset/678c5215-f14a-47e3-92bd-da43f9d7c7a9/resource/4ebe14e0-5539-4b43-985c-d3a0a5b351c9/download
+TP032,臺北市私立立人小學,大安區,私立,私立無學區,私立國小招生不受學區限制（以全市為招生範圍），官方115學年度學區CSV無此校列；地圖上不繪學區範圍,https://data.taipei/api/dataset/678c5215-f14a-47e3-92bd-da43f9d7c7a9/resource/4ebe14e0-5539-4b43-985c-d3a0a5b351c9/download
+TP033,臺北市私立新民小學,大安區,私立,私立無學區,私立國小招生不受學區限制（以全市為招生範圍），官方115學年度學區CSV無此校列；地圖上不繪學區範圍,https://data.taipei/api/dataset/678c5215-f14a-47e3-92bd-da43f9d7c7a9/resource/4ebe14e0-5539-4b43-985c-d3a0a5b351c9/download
+TP072,臺北市私立光仁小學,萬華區,私立,私立無學區,私立國小招生不受學區限制（以全市為招生範圍），官方115學年度學區CSV無此校列；地圖上不繪學區範圍,https://data.taipei/api/dataset/678c5215-f14a-47e3-92bd-da43f9d7c7a9/resource/4ebe14e0-5539-4b43-985c-d3a0a5b351c9/download
+TP090,國立政治大學附設實驗國民小學,文山區,公立,公立但不在官方學區表,國立政治大學附設實驗國民小學不在教育局115學年度學區CSV（140校）內；未自行補學區，招生方式待另查官方公告,https://data.taipei/api/dataset/678c5215-f14a-47e3-92bd-da43f9d7c7a9/resource/4ebe14e0-5539-4b43-985c-d3a0a5b351c9/download
+TP091,臺北市私立靜心高中(國小部),文山區,私立,私立無學區,私立國小招生不受學區限制（以全市為招生範圍），官方115學年度學區CSV無此校列；地圖上不繪學區範圍,https://data.taipei/api/dataset/678c5215-f14a-47e3-92bd-da43f9d7c7a9/resource/4ebe14e0-5539-4b43-985c-d3a0a5b351c9/download
+TP092,臺北市私立中山小學,文山區,私立,私立無學區,私立國小招生不受學區限制（以全市為招生範圍），官方115學年度學區CSV無此校列；地圖上不繪學區範圍,https://data.taipei/api/dataset/678c5215-f14a-47e3-92bd-da43f9d7c7a9/resource/4ebe14e0-5539-4b43-985c-d3a0a5b351c9/download
+TP093,臺北市私立再興小學,文山區,私立,私立無學區,私立國小招生不受學區限制（以全市為招生範圍），官方115學年度學區CSV無此校列；地圖上不繪學區範圍,https://data.taipei/api/dataset/678c5215-f14a-47e3-92bd-da43f9d7c7a9/resource/4ebe14e0-5539-4b43-985c-d3a0a5b351c9/download
+TP107,國立臺灣戲曲學院附設國小,內湖區,公立,公立但不在官方學區表（附設）,國立臺灣戲曲學院附設國小不在教育局115學年度學區CSV（140校）內；未自行補學區，招生方式待另查官方公告,https://data.taipei/api/dataset/678c5215-f14a-47e3-92bd-da43f9d7c7a9/resource/4ebe14e0-5539-4b43-985c-d3a0a5b351c9/download
+TP133,臺北市私立華興中學(國小部),士林區,私立,私立無學區,私立國小招生不受學區限制（以全市為招生範圍），官方115學年度學區CSV無此校列；地圖上不繪學區範圍,https://data.taipei/api/dataset/678c5215-f14a-47e3-92bd-da43f9d7c7a9/resource/4ebe14e0-5539-4b43-985c-d3a0a5b351c9/download
+TP134,臺北市私立泰北高級中學附設國小部,士林區,私立,私立無學區,私立國小招生不受學區限制（以全市為招生範圍），官方115學年度學區CSV無此校列；地圖上不繪學區範圍,https://data.taipei/api/dataset/678c5215-f14a-47e3-92bd-da43f9d7c7a9/resource/4ebe14e0-5539-4b43-985c-d3a0a5b351c9/download
+TP148,臺北市私立薇閣小學,北投區,私立,私立無學區,私立國小招生不受學區限制（以全市為招生範圍），官方115學年度學區CSV無此校列；地圖上不繪學區範圍,https://data.taipei/api/dataset/678c5215-f14a-47e3-92bd-da43f9d7c7a9/resource/4ebe14e0-5539-4b43-985c-d3a0a5b351c9/download
+TP149,臺北市私立奎山實中(國小部),北投區,私立,私立無學區,私立國小招生不受學區限制（以全市為招生範圍），官方115學年度學區CSV無此校列；地圖上不繪學區範圍,https://data.taipei/api/dataset/678c5215-f14a-47e3-92bd-da43f9d7c7a9/resource/4ebe14e0-5539-4b43-985c-d3a0a5b351c9/download

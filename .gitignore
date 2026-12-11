@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.tmp
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
