@@ -1,0 +1,457 @@
+district,li,mapping_type,school_count,schools,school_ids,has_common,has_partial,composite_eligible_school_count,composite_eligible_school_ids,composite_gap114_min,composite_gap114_max,li_choropleth_composite_gap114,li_choropleth_reason,median_price_per_ping_twd,housing_transaction_count,housing_sample_flag,housing_period_start,housing_period_end
+中山區,下埤里,單校整里,1,TP040 臺北市中山區五常國民小學,TP040,false,false,0,,,,,single_school_not_composite_eligible,709805,40,足夠,2024-12-12,2026-12-11
+中山區,中原里,單校整里,1,TP041 臺北市中山區吉林國民小學,TP041,false,false,1,TP041,-4.11,-4.11,-4.11,,758388,45,足夠,2024-12-12,2026-12-11
+中山區,中吉里,含共同學區（部分鄰別）,2,TP036 臺北市中山區長安國民小學；TP041 臺北市中山區吉林國民小學,TP036;TP041,true,true,2,TP036;TP041,-4.11,-3.5067,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,858593,46,足夠,2024-12-12,2026-12-11
+中山區,中央里,單校整里,1,TP037 臺北市中山區長春國民小學,TP037,false,false,1,TP037,0.29,0.29,0.29,,949785,18,足夠,2024-12-12,2026-12-11
+中山區,中山里,單校整里,1,TP041 臺北市中山區吉林國民小學,TP041,false,false,1,TP041,-4.11,-4.11,-4.11,,832605,104,足夠,2024-12-12,2026-12-11
+中山區,中庄里,單校整里,1,TP041 臺北市中山區吉林國民小學,TP041,false,false,1,TP041,-4.11,-4.11,-4.11,,804472,32,足夠,2024-12-12,2026-12-11
+中山區,劍潭里,多校分鄰（無共同學區）,2,TP038 臺北市中山區大直國民小學；TP122 臺北市士林區劍潭國民小學,TP038;TP122,false,true,1,TP038,0.98,0.98,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,584951,10,足夠,2024-12-12,2026-12-11
+中山區,力行里,單校整里,1,TP035 臺北市中山區中正國民小學,TP035,false,false,0,,,,,single_school_not_composite_eligible,984291,42,足夠,2024-12-12,2026-12-11
+中山區,北安里,含共同學區（整里共同）,2,TP043 臺北市中山區永安國民小學；TP103 臺北市內湖區文湖國民小學,TP043;TP103,true,false,2,TP043;TP103,-3.0667,4.2033,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1079316,11,足夠,2024-12-12,2026-12-11
+中山區,圓山里,單校整里,1,TP034 臺北市中山區中山國民小學,TP034,false,false,0,,,,,single_school_not_composite_eligible,736004,42,足夠,2024-12-12,2026-12-11
+中山區,埤頭里,單校整里,1,TP042 臺北市中山區懷生國民小學,TP042,false,false,0,,,,,single_school_not_composite_eligible,893142,26,足夠,2024-12-12,2026-12-11
+中山區,大佳里,單校整里,1,TP039 臺北市中山區大佳國民小學,TP039,false,false,0,,,,,single_school_not_composite_eligible,,0,無交易,2024-12-12,2026-12-11
+中山區,大直里,單校整里,1,TP038 臺北市中山區大直國民小學,TP038,false,false,1,TP038,0.98,0.98,0.98,,799738,36,足夠,2024-12-12,2026-12-11
+中山區,康樂里,單校整里,1,TP041 臺北市中山區吉林國民小學,TP041,false,false,1,TP041,-4.11,-4.11,-4.11,,859800,51,足夠,2024-12-12,2026-12-11
+中山區,復華里,多校分鄰（無共同學區）,2,TP035 臺北市中山區中正國民小學；TP037 臺北市中山區長春國民小學,TP035;TP037,false,true,1,TP037,0.29,0.29,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,901420,20,足夠,2024-12-12,2026-12-11
+中山區,恆安里,單校整里,1,TP034 臺北市中山區中山國民小學,TP034,false,false,0,,,,,single_school_not_composite_eligible,891003,61,足夠,2024-12-12,2026-12-11
+中山區,成功里,含共同學區（部分鄰別）,2,TP043 臺北市中山區永安國民小學；TP044 臺北市中山區濱江國民小學,TP043;TP044,true,true,2,TP043;TP044,3.33,4.2033,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1077277,17,足夠,2024-12-12,2026-12-11
+中山區,新喜里,單校整里,1,TP034 臺北市中山區中山國民小學,TP034,false,false,0,,,,,single_school_not_composite_eligible,677661,18,足夠,2024-12-12,2026-12-11
+中山區,新庄里,單校整里,1,TP034 臺北市中山區中山國民小學,TP034,false,false,0,,,,,single_school_not_composite_eligible,717257,47,足夠,2024-12-12,2026-12-11
+中山區,新生里,單校整里,1,TP034 臺北市中山區中山國民小學,TP034,false,false,0,,,,,single_school_not_composite_eligible,780646,48,足夠,2024-12-12,2026-12-11
+中山區,新福里,單校整里,1,TP034 臺北市中山區中山國民小學,TP034,false,false,0,,,,,single_school_not_composite_eligible,739669,14,足夠,2024-12-12,2026-12-11
+中山區,晴光里,單校整里,1,TP034 臺北市中山區中山國民小學,TP034,false,false,0,,,,,single_school_not_composite_eligible,808682,103,足夠,2024-12-12,2026-12-11
+中山區,朱園里,多校分鄰（無共同學區）,2,TP035 臺北市中山區中正國民小學；TP036 臺北市中山區長安國民小學,TP035;TP036,false,true,1,TP036,-3.5067,-3.5067,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,949706,55,足夠,2024-12-12,2026-12-11
+中山區,朱崙里,單校整里,1,TP035 臺北市中山區中正國民小學,TP035,false,false,0,,,,,single_school_not_composite_eligible,909304,22,足夠,2024-12-12,2026-12-11
+中山區,朱馥里,單校整里,1,TP037 臺北市中山區長春國民小學,TP037,false,false,1,TP037,0.29,0.29,0.29,,917605,36,足夠,2024-12-12,2026-12-11
+中山區,松江里,單校整里,1,TP037 臺北市中山區長春國民小學,TP037,false,false,1,TP037,0.29,0.29,0.29,,758110,28,足夠,2024-12-12,2026-12-11
+中山區,正守里,單校整里,1,TP036 臺北市中山區長安國民小學,TP036,false,false,1,TP036,-3.5067,-3.5067,-3.5067,,786236,37,足夠,2024-12-12,2026-12-11
+中山區,正得里,單校整里,1,TP036 臺北市中山區長安國民小學,TP036,false,false,1,TP036,-3.5067,-3.5067,-3.5067,,868570,48,足夠,2024-12-12,2026-12-11
+中山區,正義里,單校整里,1,TP036 臺北市中山區長安國民小學,TP036,false,false,1,TP036,-3.5067,-3.5067,-3.5067,,807320,103,足夠,2024-12-12,2026-12-11
+中山區,民安里,含共同學區（部分鄰別）,3,TP036 臺北市中山區長安國民小學；TP053 臺北市大同區日新國民小學；TP056 臺北市大同區雙蓮國民小學,TP036;TP053;TP056,true,true,2,TP036;TP056,-3.5067,-1.1067,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,979687,23,足夠,2024-12-12,2026-12-11
+中山區,永安里,含共同學區（部分鄰別）,2,TP038 臺北市中山區大直國民小學；TP043 臺北市中山區永安國民小學,TP038;TP043,true,true,2,TP038;TP043,0.98,4.2033,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1016661,45,足夠,2024-12-12,2026-12-11
+中山區,江寧里,含共同學區（部分鄰別）,2,TP037 臺北市中山區長春國民小學；TP040 臺北市中山區五常國民小學,TP037;TP040,true,true,1,TP037,0.29,0.29,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,792133,45,足夠,2024-12-12,2026-12-11
+中山區,江山里,含共同學區（部分鄰別）,2,TP037 臺北市中山區長春國民小學；TP040 臺北市中山區五常國民小學,TP037;TP040,true,true,1,TP037,0.29,0.29,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,793218,50,足夠,2024-12-12,2026-12-11
+中山區,聚盛里,單校整里,1,TP034 臺北市中山區中山國民小學,TP034,false,false,0,,,,,single_school_not_composite_eligible,660713,80,足夠,2024-12-12,2026-12-11
+中山區,聚葉里,單校整里,1,TP034 臺北市中山區中山國民小學,TP034,false,false,0,,,,,single_school_not_composite_eligible,806018,34,足夠,2024-12-12,2026-12-11
+中山區,興亞里,單校整里,1,TP036 臺北市中山區長安國民小學,TP036,false,false,1,TP036,-3.5067,-3.5067,-3.5067,,1086832,70,足夠,2024-12-12,2026-12-11
+中山區,行仁里,單校整里,1,TP040 臺北市中山區五常國民小學,TP040,false,false,0,,,,,single_school_not_composite_eligible,637186,22,足夠,2024-12-12,2026-12-11
+中山區,行孝里,單校整里,1,TP040 臺北市中山區五常國民小學,TP040,false,false,0,,,,,single_school_not_composite_eligible,643254,26,足夠,2024-12-12,2026-12-11
+中山區,行政里,單校整里,1,TP040 臺北市中山區五常國民小學,TP040,false,false,0,,,,,single_school_not_composite_eligible,701581,25,足夠,2024-12-12,2026-12-11
+中山區,金泰里,單校整里,1,TP044 臺北市中山區濱江國民小學,TP044,false,false,1,TP044,3.33,3.33,3.33,,1043425,26,足夠,2024-12-12,2026-12-11
+中山區,集英里,多校分鄰（無共同學區）,2,TP056 臺北市大同區雙蓮國民小學；TP057 臺北市大同區大同國民小學,TP056;TP057,false,true,2,TP056;TP057,-4.16,-1.1067,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,973853,61,足夠,2024-12-12,2026-12-11
+中山區,龍洲里,單校整里,1,TP037 臺北市中山區長春國民小學,TP037,false,false,1,TP037,0.29,0.29,0.29,,927836,39,足夠,2024-12-12,2026-12-11
+中正區,三愛里,單校整里,1,TP022 臺北市大安區幸安國民小學,TP022,false,false,0,,,,,single_school_not_composite_eligible,1197909,57,足夠,2024-12-12,2026-12-11
+中正區,光復里,單校整里,1,TP071 臺北市萬華區福星國民小學,TP071,false,false,1,TP071,-2.3467,-2.3467,-2.3467,,1295742,60,足夠,2024-12-12,2026-12-11
+中正區,南福里,含共同學區（部分鄰別）,3,TP045 臺北市中正區螢橋國民小學；TP049 臺北市中正區東門國民小學；TP051 臺北市立大學附設實驗國民小學,TP045;TP049;TP051,true,true,2,TP045;TP049,-6.83,5.3367,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1411355,68,足夠,2024-12-12,2026-12-11
+中正區,南門里,單校整里,1,TP048 臺北市中正區南門國民小學,TP048,false,false,0,,,,,single_school_not_composite_eligible,935582,10,足夠,2024-12-12,2026-12-11
+中正區,富水里,含共同學區（部分鄰別）,2,TP026 臺北市大安區古亭國民小學；TP027 臺北市大安區銘傳國民小學,TP026;TP027,true,true,2,TP026;TP027,3.0233,3.43,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,838332,1,不足,2024-12-12,2026-12-11
+中正區,幸市里,多校分鄰（無共同學區）,2,TP022 臺北市大安區幸安國民小學；TP050 臺北市中正區忠孝國民小學,TP022;TP050,false,true,1,TP050,2.5667,2.5667,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1489827,57,足夠,2024-12-12,2026-12-11
+中正區,幸福里,多校分鄰（無共同學區）,2,TP049 臺北市中正區東門國民小學；TP050 臺北市中正區忠孝國民小學,TP049;TP050,false,true,2,TP049;TP050,2.5667,5.3367,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1107114,30,足夠,2024-12-12,2026-12-11
+中正區,廈安里,多校分鄰（無共同學區）,2,TP047 臺北市國語實驗國民小學；TP048 臺北市中正區南門國民小學,TP047;TP048,false,true,1,TP047,2.0267,2.0267,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,764976,11,足夠,2024-12-12,2026-12-11
+中正區,建國里,單校整里,1,TP051 臺北市立大學附設實驗國民小學,TP051,false,false,0,,,,,single_school_not_composite_eligible,855566,2,不足,2024-12-12,2026-12-11
+中正區,忠勤里,單校整里,1,MOE353603 臺北市中正區忠義實驗國民小學,MOE353603,false,false,0,,,,,single_school_not_composite_eligible,681865,17,足夠,2024-12-12,2026-12-11
+中正區,愛國里,單校整里,1,TP048 臺北市中正區南門國民小學,TP048,false,false,0,,,,,single_school_not_composite_eligible,829441,8,足夠,2024-12-12,2026-12-11
+中正區,文北里,單校整里,1,TP049 臺北市中正區東門國民小學,TP049,false,false,1,TP049,5.3367,5.3367,5.3367,,1362752,39,足夠,2024-12-12,2026-12-11
+中正區,文盛里,含共同學區（部分鄰別）,2,TP026 臺北市大安區古亭國民小學；TP027 臺北市大安區銘傳國民小學,TP026;TP027,true,true,2,TP026;TP027,3.0233,3.43,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1054056,24,足夠,2024-12-12,2026-12-11
+中正區,文祥里,單校整里,1,TP049 臺北市中正區東門國民小學,TP049,false,false,1,TP049,5.3367,5.3367,5.3367,,1030683,25,足夠,2024-12-12,2026-12-11
+中正區,新營里,含共同學區（部分鄰別）,2,TP049 臺北市中正區東門國民小學；TP051 臺北市立大學附設實驗國民小學,TP049;TP051,true,true,1,TP049,5.3367,5.3367,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1259885,44,足夠,2024-12-12,2026-12-11
+中正區,東門里,單校整里,1,TP049 臺北市中正區東門國民小學,TP049,false,false,1,TP049,5.3367,5.3367,5.3367,,1049796,22,足夠,2024-12-12,2026-12-11
+中正區,板溪里,單校整里,1,TP046 臺北市中正區河堤國民小學,TP046,false,false,1,TP046,-2.1967,-2.1967,-2.1967,,904167,29,足夠,2024-12-12,2026-12-11
+中正區,林興里,單校整里,1,TP026 臺北市大安區古亭國民小學,TP026,false,false,1,TP026,3.0233,3.0233,3.0233,,841543,26,足夠,2024-12-12,2026-12-11
+中正區,梅花里,多校分鄰（無共同學區）,2,TP049 臺北市中正區東門國民小學；TP050 臺北市中正區忠孝國民小學,TP049;TP050,false,true,2,TP049;TP050,2.5667,5.3367,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,892102,10,足夠,2024-12-12,2026-12-11
+中正區,水源里,單校整里,1,TP027 臺北市大安區銘傳國民小學,TP027,false,false,1,TP027,3.43,3.43,3.43,,838077,11,足夠,2024-12-12,2026-12-11
+中正區,永功里,多校分鄰（無共同學區）,2,TP045 臺北市中正區螢橋國民小學；TP047 臺北市國語實驗國民小學,TP045;TP047,false,true,2,TP045;TP047,-6.83,2.0267,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,800011,27,足夠,2024-12-12,2026-12-11
+中正區,永昌里,多校分鄰（無共同學區）,2,MOE353603 臺北市中正區忠義實驗國民小學；TP045 臺北市中正區螢橋國民小學,MOE353603;TP045,false,true,1,TP045,-6.83,-6.83,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,619877,10,足夠,2024-12-12,2026-12-11
+中正區,河堤里,單校整里,1,TP046 臺北市中正區河堤國民小學,TP046,false,false,1,TP046,-2.1967,-2.1967,-2.1967,,837072,15,足夠,2024-12-12,2026-12-11
+中正區,網溪里,單校整里,1,TP046 臺北市中正區河堤國民小學,TP046,false,false,1,TP046,-2.1967,-2.1967,-2.1967,,724637,14,足夠,2024-12-12,2026-12-11
+中正區,螢圃里,多校分鄰（無共同學區）,2,TP045 臺北市中正區螢橋國民小學；TP046 臺北市中正區河堤國民小學,TP045;TP046,false,true,2,TP045;TP046,-6.83,-2.1967,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,940721,19,足夠,2024-12-12,2026-12-11
+中正區,螢雪里,單校整里,1,TP045 臺北市中正區螢橋國民小學,TP045,false,false,1,TP045,-6.83,-6.83,-6.83,,671837,20,足夠,2024-12-12,2026-12-11
+中正區,頂東里,多校分鄰（無共同學區）,2,TP026 臺北市大安區古亭國民小學；TP046 臺北市中正區河堤國民小學,TP026;TP046,false,true,2,TP026;TP046,-2.1967,3.0233,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,849142,31,足夠,2024-12-12,2026-12-11
+中正區,黎明里,含共同學區（部分鄰別）,2,TP051 臺北市立大學附設實驗國民小學；TP071 臺北市萬華區福星國民小學,TP051;TP071,true,true,1,TP071,-2.3467,-2.3467,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,892990,13,足夠,2024-12-12,2026-12-11
+中正區,龍光里,單校整里,1,TP047 臺北市國語實驗國民小學,TP047,false,false,1,TP047,2.0267,2.0267,2.0267,,1340532,36,足夠,2024-12-12,2026-12-11
+中正區,龍福里,多校分鄰（無共同學區）,2,TP047 臺北市國語實驗國民小學；TP051 臺北市立大學附設實驗國民小學,TP047;TP051,false,true,1,TP047,2.0267,2.0267,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,868147,10,足夠,2024-12-12,2026-12-11
+中正區,龍興里,單校整里,1,TP047 臺北市國語實驗國民小學,TP047,false,false,1,TP047,2.0267,2.0267,2.0267,,957843,6,足夠,2024-12-12,2026-12-11
+信義區,三張里,多校分鄰（無共同學區）,2,TP013 臺北市信義區信義國民小學；TP014 臺北市信義區吳興國民小學,TP013;TP014,false,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,808365,33,足夠,2024-12-12,2026-12-11
+信義區,三犁里,含共同學區（部分鄰別）,2,TP013 臺北市信義區信義國民小學；TP014 臺北市信義區吳興國民小學,TP013;TP014,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,921664,36,足夠,2024-12-12,2026-12-11
+信義區,中坡里,單校整里,1,TP015 臺北市信義區福德國民小學,TP015,false,false,1,TP015,-5.92,-5.92,-5.92,,695869,20,足夠,2024-12-12,2026-12-11
+信義區,中興里,多校分鄰（無共同學區）,2,TP011 臺北市信義區光復國民小學；TP012 臺北市信義區三興國民小學,TP011;TP012,false,true,2,TP011;TP012,-4.28,1.0333,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,968451,34,足夠,2024-12-12,2026-12-11
+信義區,中行里,單校整里,1,TP015 臺北市信義區福德國民小學,TP015,false,false,1,TP015,-5.92,-5.92,-5.92,,685708,20,足夠,2024-12-12,2026-12-11
+信義區,五全里,單校整里,1,TP010 臺北市信義區興雅國民小學,TP010,false,false,1,TP010,-2.62,-2.62,-2.62,,840940,23,足夠,2024-12-12,2026-12-11
+信義區,五常里,單校整里,1,TP010 臺北市信義區興雅國民小學,TP010,false,false,1,TP010,-2.62,-2.62,-2.62,,730454,19,足夠,2024-12-12,2026-12-11
+信義區,六合里,單校整里,1,TP014 臺北市信義區吳興國民小學,TP014,false,false,0,,,,,single_school_not_composite_eligible,632242,44,足夠,2024-12-12,2026-12-11
+信義區,六藝里,單校整里,1,TP010 臺北市信義區興雅國民小學,TP010,false,false,1,TP010,-2.62,-2.62,-2.62,,848350,14,足夠,2024-12-12,2026-12-11
+信義區,嘉興里,單校整里,1,TP012 臺北市信義區三興國民小學,TP012,false,false,1,TP012,-4.28,-4.28,-4.28,,815624,9,足夠,2024-12-12,2026-12-11
+信義區,四維里,單校整里,1,TP018 臺北市信義區雙永國民小學,TP018,false,false,1,TP018,-1.5167,-1.5167,-1.5167,,773396,19,足夠,2024-12-12,2026-12-11
+信義區,四育里,含共同學區（部分鄰別）,3,TP001 臺北市松山區松山國民小學；TP010 臺北市信義區興雅國民小學；TP018 臺北市信義區雙永國民小學,TP001;TP010;TP018,true,true,3,TP001;TP010;TP018,-5.36,-1.5167,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,761423,25,足夠,2024-12-12,2026-12-11
+信義區,國業里,單校整里,1,TP017 臺北市信義區博愛國民小學,TP017,false,false,0,,,,,single_school_not_composite_eligible,863585,33,足夠,2024-12-12,2026-12-11
+信義區,大仁里,含共同學區（整里共同）,2,TP015 臺北市信義區福德國民小學；TP018 臺北市信義區雙永國民小學,TP015;TP018,true,false,2,TP015;TP018,-5.92,-1.5167,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,844783,18,足夠,2024-12-12,2026-12-11
+信義區,大道里,含共同學區（部分鄰別）,2,TP015 臺北市信義區福德國民小學；TP018 臺北市信義區雙永國民小學,TP015;TP018,true,true,2,TP015;TP018,-5.92,-1.5167,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,764254,22,足夠,2024-12-12,2026-12-11
+信義區,安康里,單校整里,1,TP017 臺北市信義區博愛國民小學,TP017,false,false,0,,,,,single_school_not_composite_eligible,1136205,123,足夠,2024-12-12,2026-12-11
+信義區,富台里,含共同學區（部分鄰別）,2,TP017 臺北市信義區博愛國民小學；TP018 臺北市信義區雙永國民小學,TP017;TP018,true,true,1,TP018,-1.5167,-1.5167,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1072521,18,足夠,2024-12-12,2026-12-11
+信義區,廣居里,含共同學區（部分鄰別）,2,TP017 臺北市信義區博愛國民小學；TP018 臺北市信義區雙永國民小學,TP017;TP018,true,true,1,TP018,-1.5167,-1.5167,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,902986,41,足夠,2024-12-12,2026-12-11
+信義區,惠安里,單校整里,1,TP014 臺北市信義區吳興國民小學,TP014,false,false,0,,,,,single_school_not_composite_eligible,677631,45,足夠,2024-12-12,2026-12-11
+信義區,敦厚里,單校整里,1,TP010 臺北市信義區興雅國民小學,TP010,false,false,1,TP010,-2.62,-2.62,-2.62,,991155,17,足夠,2024-12-12,2026-12-11
+信義區,新仁里,多校分鄰（無共同學區）,2,TP010 臺北市信義區興雅國民小學；TP011 臺北市信義區光復國民小學,TP010;TP011,false,true,2,TP010;TP011,-2.62,1.0333,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,988772,13,足夠,2024-12-12,2026-12-11
+信義區,景勤里,多校分鄰（無共同學區）,2,TP012 臺北市信義區三興國民小學；TP013 臺北市信義區信義國民小學,TP012;TP013,false,true,1,TP012,-4.28,-4.28,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,742913,19,足夠,2024-12-12,2026-12-11
+信義區,景新里,單校整里,1,TP013 臺北市信義區信義國民小學,TP013,false,false,0,,,,,single_school_not_composite_eligible,1296508,36,足夠,2024-12-12,2026-12-11
+信義區,景聯里,含共同學區（部分鄰別）,2,TP012 臺北市信義區三興國民小學；TP013 臺北市信義區信義國民小學,TP012;TP013,true,true,1,TP012,-4.28,-4.28,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,777819,20,足夠,2024-12-12,2026-12-11
+信義區,松光里,單校整里,1,TP018 臺北市信義區雙永國民小學,TP018,false,false,1,TP018,-1.5167,-1.5167,-1.5167,,850586,23,足夠,2024-12-12,2026-12-11
+信義區,松友里,單校整里,1,TP017 臺北市信義區博愛國民小學,TP017,false,false,0,,,,,single_school_not_composite_eligible,716708,36,足夠,2024-12-12,2026-12-11
+信義區,松隆里,含共同學區（整里共同）,2,TP015 臺北市信義區福德國民小學；TP018 臺北市信義區雙永國民小學,TP015;TP018,true,false,2,TP015;TP018,-5.92,-1.5167,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,622222,4,不足,2024-12-12,2026-12-11
+信義區,正和里,單校整里,1,TP011 臺北市信義區光復國民小學,TP011,false,false,1,TP011,1.0333,1.0333,1.0333,,1015170,22,足夠,2024-12-12,2026-12-11
+信義區,永吉里,含共同學區（部分鄰別）,2,TP001 臺北市松山區松山國民小學；TP018 臺北市信義區雙永國民小學,TP001;TP018,true,true,2,TP001;TP018,-5.36,-1.5167,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,753618,10,足夠,2024-12-12,2026-12-11
+信義區,永春里,單校整里,1,TP018 臺北市信義區雙永國民小學,TP018,false,false,1,TP018,-1.5167,-1.5167,-1.5167,,905281,28,足夠,2024-12-12,2026-12-11
+信義區,泰和里,單校整里,1,TP014 臺北市信義區吳興國民小學,TP014,false,false,0,,,,,single_school_not_composite_eligible,578619,52,足夠,2024-12-12,2026-12-11
+信義區,興隆里,單校整里,1,TP011 臺北市信義區光復國民小學,TP011,false,false,1,TP011,1.0333,1.0333,1.0333,,1100055,7,足夠,2024-12-12,2026-12-11
+信義區,興雅里,單校整里,1,TP010 臺北市信義區興雅國民小學,TP010,false,false,1,TP010,-2.62,-2.62,-2.62,,979701,39,足夠,2024-12-12,2026-12-11
+信義區,西村里,單校整里,1,TP011 臺北市信義區光復國民小學,TP011,false,false,1,TP011,1.0333,1.0333,1.0333,,900740,30,足夠,2024-12-12,2026-12-11
+信義區,長春里,單校整里,1,TP018 臺北市信義區雙永國民小學,TP018,false,false,1,TP018,-1.5167,-1.5167,-1.5167,,902421,26,足夠,2024-12-12,2026-12-11
+信義區,雅祥里,單校整里,1,TP010 臺北市信義區興雅國民小學,TP010,false,false,1,TP010,-2.62,-2.62,-2.62,,935281,29,足夠,2024-12-12,2026-12-11
+信義區,雙和里,多校分鄰（無共同學區）,2,TP013 臺北市信義區信義國民小學；TP014 臺北市信義區吳興國民小學,TP013;TP014,false,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,645703,61,足夠,2024-12-12,2026-12-11
+信義區,黎安里,單校整里,1,TP021 臺北市大安區大安國民小學,TP021,false,false,0,,,,,single_school_not_composite_eligible,882114,3,不足,2024-12-12,2026-12-11
+信義區,黎平里,含共同學區（整里共同）,2,TP012 臺北市信義區三興國民小學；TP021 臺北市大安區大安國民小學,TP012;TP021,true,false,1,TP012,-4.28,-4.28,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,767598,45,足夠,2024-12-12,2026-12-11
+信義區,黎忠里,含共同學區（整里共同）,2,TP012 臺北市信義區三興國民小學；TP021 臺北市大安區大安國民小學,TP012;TP021,true,false,1,TP012,-4.28,-4.28,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,702272,21,足夠,2024-12-12,2026-12-11
+信義區,黎順里,單校整里,1,TP012 臺北市信義區三興國民小學,TP012,false,false,1,TP012,-4.28,-4.28,-4.28,,947892,25,足夠,2024-12-12,2026-12-11
+內湖區,五分里,含共同學區（部分鄰別）,2,TP097 臺北市內湖區東湖國民小學；TP105 臺北市內湖區南湖國民小學,TP097;TP105,true,true,1,TP105,0.7067,0.7067,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,724041,59,足夠,2024-12-12,2026-12-11
+內湖區,內湖里,單校整里,1,TP095 臺北市內湖區碧湖國民小學,TP095,false,false,0,,,,,single_school_not_composite_eligible,952838,41,足夠,2024-12-12,2026-12-11
+內湖區,內溝里,含共同學區（部分鄰別）,2,TP097 臺北市內湖區東湖國民小學；TP104 臺北市內湖區大湖國民小學,TP097;TP104,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,628503,23,足夠,2024-12-12,2026-12-11
+內湖區,南湖里,含共同學區（部分鄰別）,2,TP100 臺北市內湖區明湖國民小學；TP105 臺北市內湖區南湖國民小學,TP100;TP105,true,true,2,TP100;TP105,0.7067,4.2567,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,901112,29,足夠,2024-12-12,2026-12-11
+內湖區,大湖里,單校整里,1,TP104 臺北市內湖區大湖國民小學,TP104,false,false,0,,,,,single_school_not_composite_eligible,681297,45,足夠,2024-12-12,2026-12-11
+內湖區,安泰里,含共同學區（整里共同）,2,TP097 臺北市內湖區東湖國民小學；TP104 臺北市內湖區大湖國民小學,TP097;TP104,true,false,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,480073,19,足夠,2024-12-12,2026-12-11
+內湖區,安湖里,含共同學區（部分鄰別）,2,TP097 臺北市內湖區東湖國民小學；TP100 臺北市內湖區明湖國民小學,TP097;TP100,true,true,1,TP100,4.2567,4.2567,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,520821,18,足夠,2024-12-12,2026-12-11
+內湖區,寶湖里,多校分鄰（無共同學區）,2,TP102 臺北市內湖區新湖國民小學；TP106 臺北市內湖區麗湖國民小學,TP102;TP106,false,true,2,TP102;TP106,-1.76,14.0133,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,904572,74,足夠,2024-12-12,2026-12-11
+內湖區,康寧里,單校整里,1,TP100 臺北市內湖區明湖國民小學,TP100,false,false,1,TP100,4.2567,4.2567,4.2567,,699310,28,足夠,2024-12-12,2026-12-11
+內湖區,明湖里,單校整里,1,TP100 臺北市內湖區明湖國民小學,TP100,false,false,1,TP100,4.2567,4.2567,4.2567,,653646,26,足夠,2024-12-12,2026-12-11
+內湖區,東湖里,單校整里,1,TP097 臺北市內湖區東湖國民小學,TP097,false,false,0,,,,,single_school_not_composite_eligible,632199,25,足夠,2024-12-12,2026-12-11
+內湖區,樂康里,含共同學區（整里共同）,2,TP097 臺北市內湖區東湖國民小學；TP104 臺北市內湖區大湖國民小學,TP097;TP104,true,false,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,566617,24,足夠,2024-12-12,2026-12-11
+內湖區,清白里,含共同學區（部分鄰別）,2,TP099 臺北市內湖區康寧國民小學；TP104 臺北市內湖區大湖國民小學,TP099;TP104,true,true,1,TP099,0.13,0.13,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,948526,78,足夠,2024-12-12,2026-12-11
+內湖區,港墘里,單校整里,1,TP094 臺北市內湖區內湖國民小學,TP094,false,false,1,TP094,-0.1067,-0.1067,-0.1067,,774565,30,足夠,2024-12-12,2026-12-11
+內湖區,港富里,單校整里,1,TP094 臺北市內湖區內湖國民小學,TP094,false,false,1,TP094,-0.1067,-0.1067,-0.1067,,643001,34,足夠,2024-12-12,2026-12-11
+內湖區,港華里,單校整里,1,TP101 臺北市內湖區麗山國民小學,TP101,false,false,1,TP101,-1.88,-1.88,-1.88,,636213,33,足夠,2024-12-12,2026-12-11
+內湖區,港都里,單校整里,1,TP101 臺北市內湖區麗山國民小學,TP101,false,false,1,TP101,-1.88,-1.88,-1.88,,692107,24,足夠,2024-12-12,2026-12-11
+內湖區,湖元里,單校整里,1,TP102 臺北市內湖區新湖國民小學,TP102,false,false,1,TP102,-1.76,-1.76,-1.76,,571198,23,足夠,2024-12-12,2026-12-11
+內湖區,湖濱里,含共同學區（部分鄰別）,2,TP094 臺北市內湖區內湖國民小學；TP095 臺北市內湖區碧湖國民小學,TP094;TP095,true,true,1,TP094,-0.1067,-0.1067,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,661375,44,足夠,2024-12-12,2026-12-11
+內湖區,湖興里,單校整里,1,TP102 臺北市內湖區新湖國民小學,TP102,false,false,1,TP102,-1.76,-1.76,-1.76,,763588,71,足夠,2024-12-12,2026-12-11
+內湖區,瑞光里,單校整里,1,TP094 臺北市內湖區內湖國民小學,TP094,false,false,1,TP094,-0.1067,-0.1067,-0.1067,,727966,20,足夠,2024-12-12,2026-12-11
+內湖區,瑞陽里,單校整里,1,TP094 臺北市內湖區內湖國民小學,TP094,false,false,1,TP094,-0.1067,-0.1067,-0.1067,,718184,36,足夠,2024-12-12,2026-12-11
+內湖區,石潭里,含共同學區（部分鄰別）,2,TP096 臺北市內湖區潭美國民小學；TP102 臺北市內湖區新湖國民小學,TP096;TP102,true,true,2,TP096;TP102,-2.49,-1.76,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,793745,14,足夠,2024-12-12,2026-12-11
+內湖區,碧山里,單校整里,1,TP095 臺北市內湖區碧湖國民小學,TP095,false,false,0,,,,,single_school_not_composite_eligible,689150,32,足夠,2024-12-12,2026-12-11
+內湖區,秀湖里,單校整里,1,TP104 臺北市內湖區大湖國民小學,TP104,false,false,0,,,,,single_school_not_composite_eligible,684176,21,足夠,2024-12-12,2026-12-11
+內湖區,紫星里,單校整里,1,TP099 臺北市內湖區康寧國民小學,TP099,false,false,1,TP099,0.13,0.13,0.13,,640700,48,足夠,2024-12-12,2026-12-11
+內湖區,紫陽里,含共同學區（部分鄰別）,3,TP094 臺北市內湖區內湖國民小學；TP099 臺北市內湖區康寧國民小學；TP102 臺北市內湖區新湖國民小學,TP094;TP099;TP102,true,true,3,TP094;TP099;TP102,-1.76,0.13,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,881345,58,足夠,2024-12-12,2026-12-11
+內湖區,紫雲里,單校整里,1,TP099 臺北市內湖區康寧國民小學,TP099,false,false,1,TP099,0.13,0.13,0.13,,701072,33,足夠,2024-12-12,2026-12-11
+內湖區,葫洲里,含共同學區（部分鄰別）,2,TP100 臺北市內湖區明湖國民小學；TP106 臺北市內湖區麗湖國民小學,TP100;TP106,true,true,2,TP100;TP106,4.2567,14.0133,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,836525,36,足夠,2024-12-12,2026-12-11
+內湖區,蘆洲里,含共同學區（部分鄰別）,2,TP096 臺北市內湖區潭美國民小學；TP105 臺北市內湖區南湖國民小學,TP096;TP105,true,true,2,TP096;TP105,-2.49,0.7067,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,,0,無交易,2024-12-12,2026-12-11
+內湖區,行善里,單校整里,1,TP096 臺北市內湖區潭美國民小學,TP096,false,false,1,TP096,-2.49,-2.49,-2.49,,659138,33,足夠,2024-12-12,2026-12-11
+內湖區,西安里,多校分鄰（無共同學區）,2,TP098 臺北市內湖區西湖國民小學；TP103 臺北市內湖區文湖國民小學,TP098;TP103,false,true,1,TP103,-3.0667,-3.0667,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,922102,73,足夠,2024-12-12,2026-12-11
+內湖區,西康里,含共同學區（部分鄰別）,2,TP098 臺北市內湖區西湖國民小學；TP103 臺北市內湖區文湖國民小學,TP098;TP103,true,true,1,TP103,-3.0667,-3.0667,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,705614,65,足夠,2024-12-12,2026-12-11
+內湖區,西湖里,單校整里,1,TP098 臺北市內湖區西湖國民小學,TP098,false,false,0,,,,,single_school_not_composite_eligible,656775,31,足夠,2024-12-12,2026-12-11
+內湖區,週美里,單校整里,1,TP096 臺北市內湖區潭美國民小學,TP096,false,false,1,TP096,-2.49,-2.49,-2.49,,953539,63,足夠,2024-12-12,2026-12-11
+內湖區,金湖里,含共同學區（部分鄰別）,2,TP100 臺北市內湖區明湖國民小學；TP106 臺北市內湖區麗湖國民小學,TP100;TP106,true,true,2,TP100;TP106,4.2567,14.0133,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,920811,66,足夠,2024-12-12,2026-12-11
+內湖區,金瑞里,單校整里,1,TP095 臺北市內湖區碧湖國民小學,TP095,false,false,0,,,,,single_school_not_composite_eligible,668290,60,足夠,2024-12-12,2026-12-11
+內湖區,金龍里,單校整里,1,TP095 臺北市內湖區碧湖國民小學,TP095,false,false,0,,,,,single_school_not_composite_eligible,607333,16,足夠,2024-12-12,2026-12-11
+內湖區,麗山里,含共同學區（部分鄰別）,2,TP098 臺北市內湖區西湖國民小學；TP101 臺北市內湖區麗山國民小學,TP098;TP101,true,true,1,TP101,-1.88,-1.88,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,702090,21,足夠,2024-12-12,2026-12-11
+北投區,一德里,單校整里,1,TP138 臺北市北投區關渡國民小學,TP138,false,false,1,TP138,-2.21,-2.21,-2.21,,427591,21,足夠,2024-12-12,2026-12-11
+北投區,中和里,含共同學區（整里共同）,2,TP136 臺北市北投區逸仙國民小學；TP147 臺北市北投區文化國民小學,TP136;TP147,true,false,1,TP147,0.8033,0.8033,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,545966,22,足夠,2024-12-12,2026-12-11
+北投區,中央里,單校整里,1,TP135 臺北市北投區北投國民小學,TP135,false,false,1,TP135,-1.0267,-1.0267,-1.0267,,662376,44,足夠,2024-12-12,2026-12-11
+北投區,中庸里,多校分鄰（無共同學區）,2,TP144 臺北市北投區義方國民小學；TP147 臺北市北投區文化國民小學,TP144;TP147,false,true,1,TP147,0.8033,0.8033,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,638323,24,足夠,2024-12-12,2026-12-11
+北投區,中心里,多校分鄰（無共同學區）,2,TP136 臺北市北投區逸仙國民小學；TP144 臺北市北投區義方國民小學,TP136;TP144,false,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,450189,71,足夠,2024-12-12,2026-12-11
+北投區,八仙里,多校分鄰（無共同學區）,2,TP139 臺北市北投區清江國民小學；TP145 臺北市北投區立農國民小學,TP139;TP145,false,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,707274,13,足夠,2024-12-12,2026-12-11
+北投區,吉利里,單校整里,1,TP137 臺北市北投區石牌國民小學,TP137,false,false,0,,,,,single_school_not_composite_eligible,589161,22,足夠,2024-12-12,2026-12-11
+北投區,吉慶里,單校整里,1,TP137 臺北市北投區石牌國民小學,TP137,false,false,0,,,,,single_school_not_composite_eligible,648341,14,足夠,2024-12-12,2026-12-11
+北投區,大同里,單校整里,1,TP135 臺北市北投區北投國民小學,TP135,false,false,1,TP135,-1.0267,-1.0267,-1.0267,,1014702,90,足夠,2024-12-12,2026-12-11
+北投區,大屯里,多校分鄰（無共同學區）,2,TP140 臺北市北投區大屯國民小學；TP144 臺北市北投區義方國民小學,TP140;TP144,false,true,1,TP140,-5.6567,-5.6567,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,,0,無交易,2024-12-12,2026-12-11
+北投區,奇岩里,單校整里,1,TP139 臺北市北投區清江國民小學,TP139,false,false,0,,,,,single_school_not_composite_eligible,843825,56,足夠,2024-12-12,2026-12-11
+北投區,尊賢里,多校分鄰（無共同學區）,2,TP137 臺北市北投區石牌國民小學；TP145 臺北市北投區立農國民小學,TP137;TP145,false,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,621568,19,足夠,2024-12-12,2026-12-11
+北投區,建民里,單校整里,1,TP143 臺北市北投區文林國民小學,TP143,false,false,1,TP143,-12.47,-12.47,-12.47,,896337,18,足夠,2024-12-12,2026-12-11
+北投區,振華里,多校分鄰（無共同學區）,2,TP137 臺北市北投區石牌國民小學；TP146 臺北市北投區明德國民小學,TP137;TP146,false,true,1,TP146,4.5433,4.5433,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,703166,28,足夠,2024-12-12,2026-12-11
+北投區,文化里,單校整里,1,TP147 臺北市北投區文化國民小學,TP147,false,false,1,TP147,0.8033,0.8033,0.8033,,529783,25,足夠,2024-12-12,2026-12-11
+北投區,文林里,單校整里,1,TP143 臺北市北投區文林國民小學,TP143,false,false,1,TP143,-12.47,-12.47,-12.47,,623753,17,足夠,2024-12-12,2026-12-11
+北投區,智仁里,單校整里,1,TP147 臺北市北投區文化國民小學,TP147,false,false,1,TP147,0.8033,0.8033,0.8033,,423419,46,足夠,2024-12-12,2026-12-11
+北投區,東華里,多校分鄰（無共同學區）,2,TP137 臺北市北投區石牌國民小學；TP145 臺北市北投區立農國民小學,TP137;TP145,false,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,643178,12,足夠,2024-12-12,2026-12-11
+北投區,林泉里,含共同學區（部分鄰別）,2,TP136 臺北市北投區逸仙國民小學；TP144 臺北市北投區義方國民小學,TP136;TP144,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,371825,70,足夠,2024-12-12,2026-12-11
+北投區,桃源里,單校整里,1,TP142 臺北市北投區桃源國民小學,TP142,false,false,1,TP142,-26.06,-26.06,-26.06,,436169,35,足夠,2024-12-12,2026-12-11
+北投區,榮光里,單校整里,1,TP137 臺北市北投區石牌國民小學,TP137,false,false,0,,,,,single_school_not_composite_eligible,766272,25,足夠,2024-12-12,2026-12-11
+北投區,榮華里,含共同學區（部分鄰別）,2,TP128 臺北市士林區天母國民小學；TP146 臺北市北投區明德國民小學,TP128;TP146,true,true,1,TP146,4.5433,4.5433,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,771780,29,足夠,2024-12-12,2026-12-11
+北投區,永和里,單校整里,1,TP128 臺北市士林區天母國民小學,TP128,false,false,0,,,,,single_school_not_composite_eligible,500511,89,足夠,2024-12-12,2026-12-11
+北投區,永明里,單校整里,1,TP137 臺北市北投區石牌國民小學,TP137,false,false,0,,,,,single_school_not_composite_eligible,809361,19,足夠,2024-12-12,2026-12-11
+北投區,永欣里,單校整里,1,TP128 臺北市士林區天母國民小學,TP128,false,false,0,,,,,single_school_not_composite_eligible,825394,84,足夠,2024-12-12,2026-12-11
+北投區,泉源里,多校分鄰（無共同學區）,2,MOE423607 臺北市北投區泉源實驗國民小學；TP144 臺北市北投區義方國民小學,MOE423607;TP144,false,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,471329,1,不足,2024-12-12,2026-12-11
+北投區,洲美里,含共同學區（整里共同）,3,TP115 臺北市士林區士林國民小學；TP129 臺北市士林區文昌國民小學；TP143 臺北市北投區文林國民小學,TP115;TP129;TP143,true,false,2,TP115;TP143,-12.47,-1.1,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,686346,5,足夠,2024-12-12,2026-12-11
+北投區,清江里,多校分鄰（無共同學區）,2,TP135 臺北市北投區北投國民小學；TP139 臺北市北投區清江國民小學,TP135;TP139,false,true,1,TP135,-1.0267,-1.0267,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,737452,37,足夠,2024-12-12,2026-12-11
+北投區,湖山里,含共同學區（部分鄰別）,2,TP118 臺北市士林區陽明山國民小學；TP141 臺北市北投區湖山國民小學,TP118;TP141,true,true,2,TP118;TP141,-36.29,-16.26,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,341010,10,足夠,2024-12-12,2026-12-11
+北投區,湖田里,含共同學區（部分鄰別）,2,MOE423605 臺北市北投區湖田實驗國民小學；TP141 臺北市北投區湖山國民小學,MOE423605;TP141,true,true,1,TP141,-16.26,-16.26,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,,0,無交易,2024-12-12,2026-12-11
+北投區,溫泉里,多校分鄰（無共同學區）,2,TP135 臺北市北投區北投國民小學；TP136 臺北市北投區逸仙國民小學,TP135;TP136,false,true,1,TP135,-1.0267,-1.0267,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,466870,45,足夠,2024-12-12,2026-12-11
+北投區,石牌里,單校整里,1,TP143 臺北市北投區文林國民小學,TP143,false,false,1,TP143,-12.47,-12.47,-12.47,,807581,26,足夠,2024-12-12,2026-12-11
+北投區,福興里,單校整里,1,TP137 臺北市北投區石牌國民小學,TP137,false,false,0,,,,,single_school_not_composite_eligible,755360,39,足夠,2024-12-12,2026-12-11
+北投區,秀山里,含共同學區（整里共同）,2,TP136 臺北市北投區逸仙國民小學；TP147 臺北市北投區文化國民小學,TP136;TP147,true,false,1,TP147,0.8033,0.8033,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,432417,9,足夠,2024-12-12,2026-12-11
+北投區,稻香里,單校整里,1,TP142 臺北市北投區桃源國民小學,TP142,false,false,1,TP142,-26.06,-26.06,-26.06,,570944,56,足夠,2024-12-12,2026-12-11
+北投區,立賢里,多校分鄰（無共同學區）,2,TP137 臺北市北投區石牌國民小學；TP145 臺北市北投區立農國民小學,TP137;TP145,false,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,600593,23,足夠,2024-12-12,2026-12-11
+北投區,立農里,含共同學區（部分鄰別）,2,TP137 臺北市北投區石牌國民小學；TP145 臺北市北投區立農國民小學,TP137;TP145,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,705675,38,足夠,2024-12-12,2026-12-11
+北投區,裕民里,多校分鄰（無共同學區）,2,TP137 臺北市北投區石牌國民小學；TP146 臺北市北投區明德國民小學,TP137;TP146,false,true,1,TP146,4.5433,4.5433,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,709145,31,足夠,2024-12-12,2026-12-11
+北投區,豐年里,單校整里,1,TP147 臺北市北投區文化國民小學,TP147,false,false,1,TP147,0.8033,0.8033,0.8033,,570082,12,足夠,2024-12-12,2026-12-11
+北投區,長安里,含共同學區（部分鄰別）,2,TP135 臺北市北投區北投國民小學；TP136 臺北市北投區逸仙國民小學,TP135;TP136,true,true,1,TP135,-1.0267,-1.0267,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,590284,44,足夠,2024-12-12,2026-12-11
+北投區,開明里,單校整里,1,TP144 臺北市北投區義方國民小學,TP144,false,false,0,,,,,single_school_not_composite_eligible,456905,30,足夠,2024-12-12,2026-12-11
+北投區,關渡里,單校整里,1,TP138 臺北市北投區關渡國民小學,TP138,false,false,1,TP138,-2.21,-2.21,-2.21,,501100,41,足夠,2024-12-12,2026-12-11
+南港區,三重里,單校整里,1,TP108 臺北市南港區南港國民小學,TP108,false,false,0,,,,,single_school_not_composite_eligible,990073,96,足夠,2024-12-12,2026-12-11
+南港區,中南里,單校整里,1,TP108 臺北市南港區南港國民小學,TP108,false,false,0,,,,,single_school_not_composite_eligible,787985,4,不足,2024-12-12,2026-12-11
+南港區,中研里,含共同學區（整里共同）,3,TP108 臺北市南港區南港國民小學；TP109 臺北市南港區舊莊國民小學；TP112 臺北市南港區胡適國民小學,TP108;TP109;TP112,true,false,1,TP109,-14.43,-14.43,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,543321,40,足夠,2024-12-12,2026-12-11
+南港區,九如里,含共同學區（整里共同）,3,TP108 臺北市南港區南港國民小學；TP109 臺北市南港區舊莊國民小學；TP112 臺北市南港區胡適國民小學,TP108;TP109;TP112,true,false,1,TP109,-14.43,-14.43,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,471612,32,足夠,2024-12-12,2026-12-11
+南港區,仁福里,單校整里,1,TP114 臺北市南港區修德國民小學,TP114,false,false,1,TP114,-4.5367,-4.5367,-4.5367,,635365,24,足夠,2024-12-12,2026-12-11
+南港區,南港里,多校分鄰（無共同學區）,2,TP108 臺北市南港區南港國民小學；TP113 臺北市南港區東新國民小學,TP108;TP113,false,true,1,TP113,-3.5733,-3.5733,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,992337,33,足夠,2024-12-12,2026-12-11
+南港區,合成里,含共同學區（部分鄰別）,4,TP001 臺北市松山區松山國民小學；TP018 臺北市信義區雙永國民小學；TP110 臺北市南港區玉成國民小學；TP111 臺北市南港區成德國民小學,TP001;TP018;TP110;TP111,true,true,4,TP001;TP018;TP110;TP111,-5.6067,-0.9933,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1123615,48,足夠,2024-12-12,2026-12-11
+南港區,成福里,多校分鄰（無共同學區）,2,TP015 臺北市信義區福德國民小學；TP114 臺北市南港區修德國民小學,TP015;TP114,false,true,2,TP015;TP114,-5.92,-4.5367,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,668869,32,足夠,2024-12-12,2026-12-11
+南港區,新光里,多校分鄰（無共同學區）,2,TP110 臺北市南港區玉成國民小學；TP114 臺北市南港區修德國民小學,TP110;TP114,false,true,2,TP110;TP114,-5.6067,-4.5367,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,719251,15,足夠,2024-12-12,2026-12-11
+南港區,新富里,單校整里,1,TP108 臺北市南港區南港國民小學,TP108,false,false,0,,,,,single_school_not_composite_eligible,739661,17,足夠,2024-12-12,2026-12-11
+南港區,東新里,多校分鄰（無共同學區）,2,TP110 臺北市南港區玉成國民小學；TP113 臺北市南港區東新國民小學,TP110;TP113,false,true,2,TP110;TP113,-5.6067,-3.5733,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1058720,80,足夠,2024-12-12,2026-12-11
+南港區,東明里,多校分鄰（無共同學區）,2,TP110 臺北市南港區玉成國民小學；TP113 臺北市南港區東新國民小學,TP110;TP113,false,true,2,TP110;TP113,-5.6067,-3.5733,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,905443,14,足夠,2024-12-12,2026-12-11
+南港區,玉成里,多校分鄰（無共同學區）,2,TP001 臺北市松山區松山國民小學；TP110 臺北市南港區玉成國民小學,TP001;TP110,false,true,2,TP001;TP110,-5.6067,-5.36,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,906292,23,足夠,2024-12-12,2026-12-11
+南港區,百福里,單校整里,1,TP015 臺北市信義區福德國民小學,TP015,false,false,1,TP015,-5.92,-5.92,-5.92,,694691,30,足夠,2024-12-12,2026-12-11
+南港區,聯成里,單校整里,1,TP111 臺北市南港區成德國民小學,TP111,false,false,1,TP111,-0.9933,-0.9933,-0.9933,,720937,9,足夠,2024-12-12,2026-12-11
+南港區,舊莊里,單校整里,1,TP109 臺北市南港區舊莊國民小學,TP109,false,false,1,TP109,-14.43,-14.43,-14.43,,566708,49,足夠,2024-12-12,2026-12-11
+南港區,萬福里,單校整里,1,TP111 臺北市南港區成德國民小學,TP111,false,false,1,TP111,-0.9933,-0.9933,-0.9933,,719363,14,足夠,2024-12-12,2026-12-11
+南港區,西新里,單校整里,1,TP110 臺北市南港區玉成國民小學,TP110,false,false,1,TP110,-5.6067,-5.6067,-5.6067,,627224,1,不足,2024-12-12,2026-12-11
+南港區,重陽里,含共同學區（部分鄰別）,2,TP110 臺北市南港區玉成國民小學；TP113 臺北市南港區東新國民小學,TP110;TP113,true,true,2,TP110;TP113,-5.6067,-3.5733,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,839126,33,足夠,2024-12-12,2026-12-11
+南港區,鴻福里,單校整里,1,TP114 臺北市南港區修德國民小學,TP114,false,false,1,TP114,-4.5367,-4.5367,-4.5367,,771700,18,足夠,2024-12-12,2026-12-11
+士林區,三玉里,多校分鄰（無共同學區）,3,TP116 臺北市士林區士東國民小學；TP130 臺北市士林區芝山國民小學；TP132 臺北市士林區三玉國民小學,TP116;TP130;TP132,false,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,708279,29,足夠,2024-12-12,2026-12-11
+士林區,仁勇里,單校整里,1,TP115 臺北市士林區士林國民小學,TP115,false,false,1,TP115,-1.1,-1.1,-1.1,,942813,20,足夠,2024-12-12,2026-12-11
+士林區,公館里,單校整里,1,TP118 臺北市士林區陽明山國民小學,TP118,false,false,1,TP118,-36.29,-36.29,-36.29,,747680,1,不足,2024-12-12,2026-12-11
+士林區,前港里,單校整里,1,TP124 臺北市士林區百齡國民小學,TP124,false,false,1,TP124,-0.8033,-0.8033,-0.8033,,645139,9,足夠,2024-12-12,2026-12-11
+士林區,名山里,含共同學區（部分鄰別）,2,TP120 臺北市士林區雨聲國民小學；TP127 臺北市士林區雨農國民小學,TP120;TP127,true,true,1,TP120,-5.2933,-5.2933,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,686029,32,足夠,2024-12-12,2026-12-11
+士林區,天和里,含共同學區（部分鄰別）,2,TP128 臺北市士林區天母國民小學；TP132 臺北市士林區三玉國民小學,TP128;TP132,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,583740,43,足夠,2024-12-12,2026-12-11
+士林區,天壽里,多校分鄰（無共同學區）,2,TP116 臺北市士林區士東國民小學；TP128 臺北市士林區天母國民小學,TP116;TP128,false,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,752240,40,足夠,2024-12-12,2026-12-11
+士林區,天山里,含共同學區（部分鄰別）,2,TP128 臺北市士林區天母國民小學；TP132 臺北市士林區三玉國民小學,TP128;TP132,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,663735,44,足夠,2024-12-12,2026-12-11
+士林區,天母里,單校整里,1,TP128 臺北市士林區天母國民小學,TP128,false,false,0,,,,,single_school_not_composite_eligible,658098,32,足夠,2024-12-12,2026-12-11
+士林區,天玉里,單校整里,1,TP128 臺北市士林區天母國民小學,TP128,false,false,0,,,,,single_school_not_composite_eligible,853717,72,足夠,2024-12-12,2026-12-11
+士林區,天祿里,單校整里,1,TP116 臺北市士林區士東國民小學,TP116,false,false,0,,,,,single_school_not_composite_eligible,827102,35,足夠,2024-12-12,2026-12-11
+士林區,天福里,含共同學區（部分鄰別）,2,TP116 臺北市士林區士東國民小學；TP132 臺北市士林區三玉國民小學,TP116;TP132,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,699763,30,足夠,2024-12-12,2026-12-11
+士林區,富光里,單校整里,1,TP126 臺北市士林區葫蘆國民小學,TP126,false,false,1,TP126,-5.8433,-5.8433,-5.8433,,574404,21,足夠,2024-12-12,2026-12-11
+士林區,富洲里,單校整里,1,TP121 臺北市士林區富安國民小學,TP121,false,false,1,TP121,-11.5567,-11.5567,-11.5567,,339622,14,足夠,2024-12-12,2026-12-11
+士林區,岩山里,含共同學區（整里共同）,3,TP120 臺北市士林區雨聲國民小學；TP127 臺北市士林區雨農國民小學；TP130 臺北市士林區芝山國民小學,TP120;TP127;TP130,true,false,1,TP120,-5.2933,-5.2933,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,732742,16,足夠,2024-12-12,2026-12-11
+士林區,平等里,單校整里,1,TP123 臺北市士林區平等國民小學,TP123,false,false,1,TP123,-22.7567,-22.7567,-22.7567,,,0,無交易,2024-12-12,2026-12-11
+士林區,後港里,單校整里,1,TP124 臺北市士林區百齡國民小學,TP124,false,false,1,TP124,-0.8033,-0.8033,-0.8033,,619642,34,足夠,2024-12-12,2026-12-11
+士林區,德華里,單校整里,1,TP129 臺北市士林區文昌國民小學,TP129,false,false,0,,,,,single_school_not_composite_eligible,718026,38,足夠,2024-12-12,2026-12-11
+士林區,德行里,多校分鄰（無共同學區）,2,TP129 臺北市士林區文昌國民小學；TP131 臺北市士林區蘭雅國民小學,TP129;TP131,false,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,794299,18,足夠,2024-12-12,2026-12-11
+士林區,忠誠里,含共同學區（部分鄰別）,2,TP127 臺北市士林區雨農國民小學；TP131 臺北市士林區蘭雅國民小學,TP127;TP131,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,710213,31,足夠,2024-12-12,2026-12-11
+士林區,承德里,單校整里,1,TP122 臺北市士林區劍潭國民小學,TP122,false,false,0,,,,,single_school_not_composite_eligible,799985,45,足夠,2024-12-12,2026-12-11
+士林區,新安里,單校整里,1,TP118 臺北市士林區陽明山國民小學,TP118,false,false,1,TP118,-36.29,-36.29,-36.29,,348939,4,不足,2024-12-12,2026-12-11
+士林區,明勝里,單校整里,1,TP122 臺北市士林區劍潭國民小學,TP122,false,false,0,,,,,single_school_not_composite_eligible,628776,14,足夠,2024-12-12,2026-12-11
+士林區,東山里,含共同學區（部分鄰別）,2,TP130 臺北市士林區芝山國民小學；TP132 臺北市士林區三玉國民小學,TP130;TP132,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,684314,13,足夠,2024-12-12,2026-12-11
+士林區,永倫里,單校整里,1,TP119 臺北市士林區社子國民小學,TP119,false,false,1,TP119,-15.18,-15.18,-15.18,,506667,20,足夠,2024-12-12,2026-12-11
+士林區,永福里,單校整里,1,TP118 臺北市士林區陽明山國民小學,TP118,false,false,1,TP118,-36.29,-36.29,-36.29,,,0,無交易,2024-12-12,2026-12-11
+士林區,溪山里,含共同學區（整里共同）,2,MOE413609 臺北市士林區溪山實驗國民小學；TP117 臺北市士林區福林國民小學,MOE413609;TP117,true,false,1,TP117,-1.9567,-1.9567,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,,0,無交易,2024-12-12,2026-12-11
+士林區,百齡里,單校整里,1,TP124 臺北市士林區百齡國民小學,TP124,false,false,1,TP124,-0.8033,-0.8033,-0.8033,,619981,26,足夠,2024-12-12,2026-12-11
+士林區,社園里,單校整里,1,TP119 臺北市士林區社子國民小學,TP119,false,false,1,TP119,-15.18,-15.18,-15.18,,497111,25,足夠,2024-12-12,2026-12-11
+士林區,社子里,多校分鄰（無共同學區）,2,TP119 臺北市士林區社子國民小學；TP126 臺北市士林區葫蘆國民小學,TP119;TP126,false,true,2,TP119;TP126,-15.18,-5.8433,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,616305,11,足夠,2024-12-12,2026-12-11
+士林區,社新里,多校分鄰（無共同學區）,2,TP119 臺北市士林區社子國民小學；TP126 臺北市士林區葫蘆國民小學,TP119;TP126,false,true,2,TP119;TP126,-15.18,-5.8433,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,549525,32,足夠,2024-12-12,2026-12-11
+士林區,福中里,單校整里,1,TP124 臺北市士林區百齡國民小學,TP124,false,false,1,TP124,-0.8033,-0.8033,-0.8033,,597075,22,足夠,2024-12-12,2026-12-11
+士林區,福佳里,含共同學區（整里共同）,2,TP115 臺北市士林區士林國民小學；TP129 臺北市士林區文昌國民小學,TP115;TP129,true,false,1,TP115,-1.1,-1.1,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,759009,23,足夠,2024-12-12,2026-12-11
+士林區,福安里,多校分鄰（無共同學區）,2,TP119 臺北市士林區社子國民小學；TP121 臺北市士林區富安國民小學,TP119;TP121,false,true,2,TP119;TP121,-15.18,-11.5567,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,,0,無交易,2024-12-12,2026-12-11
+士林區,福德里,單校整里,1,TP115 臺北市士林區士林國民小學,TP115,false,false,1,TP115,-1.1,-1.1,-1.1,,710112,18,足夠,2024-12-12,2026-12-11
+士林區,福志里,單校整里,1,TP117 臺北市士林區福林國民小學,TP117,false,false,1,TP117,-1.9567,-1.9567,-1.9567,,891150,34,足夠,2024-12-12,2026-12-11
+士林區,福林里,多校分鄰（無共同學區）,2,TP115 臺北市士林區士林國民小學；TP117 臺北市士林區福林國民小學,TP115;TP117,false,true,2,TP115;TP117,-1.9567,-1.1,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1108851,8,足夠,2024-12-12,2026-12-11
+士林區,福華里,含共同學區（部分鄰別）,2,TP122 臺北市士林區劍潭國民小學；TP124 臺北市士林區百齡國民小學,TP122;TP124,true,true,1,TP124,-0.8033,-0.8033,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,583112,41,足夠,2024-12-12,2026-12-11
+士林區,福順里,單校整里,1,TP126 臺北市士林區葫蘆國民小學,TP126,false,false,1,TP126,-5.8433,-5.8433,-5.8433,,588918,22,足夠,2024-12-12,2026-12-11
+士林區,義信里,單校整里,1,TP115 臺北市士林區士林國民小學,TP115,false,false,1,TP115,-1.1,-1.1,-1.1,,842950,6,足夠,2024-12-12,2026-12-11
+士林區,翠山里,單校部分鄰別,1,TP125 臺北市士林區雙溪國民小學,TP125,false,true,1,TP125,-3.3767,-3.3767,-3.3767,,477333,22,足夠,2024-12-12,2026-12-11
+士林區,聖山里,含共同學區（部分鄰別）,2,TP127 臺北市士林區雨農國民小學；TP130 臺北市士林區芝山國民小學,TP127;TP130,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,659088,24,足夠,2024-12-12,2026-12-11
+士林區,臨溪里,含共同學區（部分鄰別）,5,TP117 臺北市士林區福林國民小學；TP120 臺北市士林區雨聲國民小學；TP125 臺北市士林區雙溪國民小學；TP127 臺北市士林區雨農國民小學；TP130 臺北市士林區芝山國民小學,TP117;TP120;TP125;TP127;TP130,true,true,3,TP117;TP120;TP125,-5.2933,-1.9567,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1905937,3,不足,2024-12-12,2026-12-11
+士林區,舊佳里,多校分鄰（無共同學區）,2,TP115 臺北市士林區士林國民小學；TP117 臺北市士林區福林國民小學,TP115;TP117,false,true,2,TP115;TP117,-1.9567,-1.1,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,932222,44,足夠,2024-12-12,2026-12-11
+士林區,芝山里,含共同學區（部分鄰別）,4,TP118 臺北市士林區陽明山國民小學；TP120 臺北市士林區雨聲國民小學；TP127 臺北市士林區雨農國民小學；TP130 臺北市士林區芝山國民小學,TP118;TP120;TP127;TP130,true,true,2,TP118;TP120,-36.29,-5.2933,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,689679,20,足夠,2024-12-12,2026-12-11
+士林區,菁山里,單校整里,1,TP118 臺北市士林區陽明山國民小學,TP118,false,false,1,TP118,-36.29,-36.29,-36.29,,640556,1,不足,2024-12-12,2026-12-11
+士林區,葫東里,單校整里,1,TP126 臺北市士林區葫蘆國民小學,TP126,false,false,1,TP126,-5.8433,-5.8433,-5.8433,,554345,14,足夠,2024-12-12,2026-12-11
+士林區,葫蘆里,單校整里,1,TP126 臺北市士林區葫蘆國民小學,TP126,false,false,1,TP126,-5.8433,-5.8433,-5.8433,,599740,19,足夠,2024-12-12,2026-12-11
+士林區,蘭興里,含共同學區（部分鄰別）,2,TP129 臺北市士林區文昌國民小學；TP131 臺北市士林區蘭雅國民小學,TP129;TP131,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,651789,27,足夠,2024-12-12,2026-12-11
+士林區,蘭雅里,含共同學區（部分鄰別）,2,TP116 臺北市士林區士東國民小學；TP131 臺北市士林區蘭雅國民小學,TP116;TP131,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,742777,37,足夠,2024-12-12,2026-12-11
+士林區,陽明里,單校整里,1,TP118 臺北市士林區陽明山國民小學,TP118,false,false,1,TP118,-36.29,-36.29,-36.29,,423217,31,足夠,2024-12-12,2026-12-11
+大同區,保安里,單校整里,1,TP058 臺北市大同區大龍國民小學,TP058,false,false,1,TP058,-5.98,-5.98,-5.98,,700493,11,足夠,2024-12-12,2026-12-11
+大同區,光能里,多校分鄰（無共同學區）,2,TP052 臺北市大同區蓬萊國民小學；TP053 臺北市大同區日新國民小學,TP052;TP053,false,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1096581,29,足夠,2024-12-12,2026-12-11
+大同區,南芳里,多校分鄰（無共同學區）,2,TP054 臺北市大同區太平國民小學；TP055 臺北市大同區永樂國民小學,TP054;TP055,false,true,1,TP055,-0.44,-0.44,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,764649,19,足夠,2024-12-12,2026-12-11
+大同區,國慶里,單校整里,1,TP059 臺北市大同區延平國民小學,TP059,false,false,1,TP059,-3.24,-3.24,-3.24,,768757,14,足夠,2024-12-12,2026-12-11
+大同區,國順里,單校整里,1,TP059 臺北市大同區延平國民小學,TP059,false,false,1,TP059,-3.24,-3.24,-3.24,,639141,6,足夠,2024-12-12,2026-12-11
+大同區,大有里,單校整里,1,TP055 臺北市大同區永樂國民小學,TP055,false,false,1,TP055,-0.44,-0.44,-0.44,,743442,9,足夠,2024-12-12,2026-12-11
+大同區,延平里,單校整里,1,TP054 臺北市大同區太平國民小學,TP054,false,false,0,,,,,single_school_not_composite_eligible,686566,16,足夠,2024-12-12,2026-12-11
+大同區,建功里,含共同學區（部分鄰別）,3,TP052 臺北市大同區蓬萊國民小學；TP053 臺北市大同區日新國民小學；TP054 臺北市大同區太平國民小學,TP052;TP053;TP054,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,950342,15,足夠,2024-12-12,2026-12-11
+大同區,建明里,單校整里,1,TP053 臺北市大同區日新國民小學,TP053,false,false,0,,,,,single_school_not_composite_eligible,978534,9,足夠,2024-12-12,2026-12-11
+大同區,建泰里,單校整里,1,TP053 臺北市大同區日新國民小學,TP053,false,false,0,,,,,single_school_not_composite_eligible,988463,6,足夠,2024-12-12,2026-12-11
+大同區,揚雅里,單校整里,1,TP057 臺北市大同區大同國民小學,TP057,false,false,1,TP057,-4.16,-4.16,-4.16,,637710,12,足夠,2024-12-12,2026-12-11
+大同區,斯文里,單校整里,1,TP057 臺北市大同區大同國民小學,TP057,false,false,1,TP057,-4.16,-4.16,-4.16,,719373,22,足夠,2024-12-12,2026-12-11
+大同區,星明里,多校分鄰（無共同學區）,2,TP052 臺北市大同區蓬萊國民小學；TP053 臺北市大同區日新國民小學,TP052;TP053,false,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,781757,33,足夠,2024-12-12,2026-12-11
+大同區,景星里,單校整里,1,TP060 臺北市大同區大橋國民小學,TP060,false,false,0,,,,,single_school_not_composite_eligible,650117,7,足夠,2024-12-12,2026-12-11
+大同區,朝陽里,含共同學區（部分鄰別）,2,TP052 臺北市大同區蓬萊國民小學；TP054 臺北市大同區太平國民小學,TP052;TP054,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,827826,21,足夠,2024-12-12,2026-12-11
+大同區,民權里,單校整里,1,TP056 臺北市大同區雙蓮國民小學,TP056,false,false,1,TP056,-1.1067,-1.1067,-1.1067,,884874,20,足夠,2024-12-12,2026-12-11
+大同區,永樂里,多校分鄰（無共同學區）,2,TP054 臺北市大同區太平國民小學；TP055 臺北市大同區永樂國民小學,TP054;TP055,false,true,1,TP055,-0.44,-0.44,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,648570,15,足夠,2024-12-12,2026-12-11
+大同區,玉泉里,多校分鄰（無共同學區）,3,TP054 臺北市大同區太平國民小學；TP055 臺北市大同區永樂國民小學；TP071 臺北市萬華區福星國民小學,TP054;TP055;TP071,false,true,2,TP055;TP071,-2.3467,-0.44,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,700890,16,足夠,2024-12-12,2026-12-11
+大同區,老師里,單校整里,1,TP058 臺北市大同區大龍國民小學,TP058,false,false,1,TP058,-5.98,-5.98,-5.98,,542216,12,足夠,2024-12-12,2026-12-11
+大同區,至聖里,單校整里,1,TP058 臺北市大同區大龍國民小學,TP058,false,false,1,TP058,-5.98,-5.98,-5.98,,720652,33,足夠,2024-12-12,2026-12-11
+大同區,蓬萊里,單校整里,1,TP057 臺北市大同區大同國民小學,TP057,false,false,1,TP057,-4.16,-4.16,-4.16,,1037034,52,足夠,2024-12-12,2026-12-11
+大同區,鄰江里,單校整里,1,TP059 臺北市大同區延平國民小學,TP059,false,false,1,TP059,-3.24,-3.24,-3.24,,651940,20,足夠,2024-12-12,2026-12-11
+大同區,重慶里,單校整里,1,TP058 臺北市大同區大龍國民小學,TP058,false,false,1,TP058,-5.98,-5.98,-5.98,,819572,32,足夠,2024-12-12,2026-12-11
+大同區,隆和里,含共同學區（部分鄰別）,2,TP059 臺北市大同區延平國民小學；TP060 臺北市大同區大橋國民小學,TP059;TP060,true,true,1,TP059,-3.24,-3.24,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1041029,28,足夠,2024-12-12,2026-12-11
+大同區,雙連里,多校分鄰（無共同學區）,2,TP052 臺北市大同區蓬萊國民小學；TP056 臺北市大同區雙蓮國民小學,TP052;TP056,false,true,1,TP056,-1.1067,-1.1067,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1091553,62,足夠,2024-12-12,2026-12-11
+大安區,仁愛里,單校整里,1,TP024 臺北市大安區仁愛國民小學,TP024,false,false,0,,,,,single_school_not_composite_eligible,1185681,63,足夠,2024-12-12,2026-12-11
+大安區,仁慈里,單校整里,1,TP024 臺北市大安區仁愛國民小學,TP024,false,false,0,,,,,single_school_not_composite_eligible,1397898,34,足夠,2024-12-12,2026-12-11
+大安區,住安里,單校整里,1,TP023 臺北市大安區建安國民小學,TP023,false,false,1,TP023,2.64,2.64,2.64,,1173312,50,足夠,2024-12-12,2026-12-11
+大安區,光信里,多校分鄰（無共同學區）,2,TP011 臺北市信義區光復國民小學；TP024 臺北市大安區仁愛國民小學,TP011;TP024,false,true,1,TP011,1.0333,1.0333,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1011415,47,足夠,2024-12-12,2026-12-11
+大安區,光明里,單校整里,1,TP025 臺北市大安區金華國民小學,TP025,false,false,1,TP025,4.5567,4.5567,4.5567,,1424842,16,足夠,2024-12-12,2026-12-11
+大安區,光武里,多校分鄰（無共同學區）,2,TP003 臺北市松山區敦化國民小學；TP024 臺北市大安區仁愛國民小學,TP003;TP024,false,true,1,TP003,3.7967,3.7967,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1035582,86,足夠,2024-12-12,2026-12-11
+大安區,全安里,單校整里,1,TP023 臺北市大安區建安國民小學,TP023,false,false,1,TP023,2.64,2.64,2.64,,954051,36,足夠,2024-12-12,2026-12-11
+大安區,古莊里,含共同學區（部分鄰別）,2,TP020 臺北市大安區龍安國民小學；TP026 臺北市大安區古亭國民小學,TP020;TP026,true,true,1,TP026,3.0233,3.0233,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1165469,56,足夠,2024-12-12,2026-12-11
+大安區,古風里,單校整里,1,TP026 臺北市大安區古亭國民小學,TP026,false,false,1,TP026,3.0233,3.0233,3.0233,,941395,25,足夠,2024-12-12,2026-12-11
+大安區,和安里,單校整里,1,TP022 臺北市大安區幸安國民小學,TP022,false,false,0,,,,,single_school_not_composite_eligible,1439352,62,足夠,2024-12-12,2026-12-11
+大安區,大學里,含共同學區（部分鄰別）,2,TP020 臺北市大安區龍安國民小學；TP026 臺北市大安區古亭國民小學,TP020;TP026,true,true,1,TP026,3.0233,3.0233,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1066121,42,足夠,2024-12-12,2026-12-11
+大安區,學府里,含共同學區（部分鄰別）,2,TP027 臺北市大安區銘傳國民小學；TP028 臺北市大安區公館國民小學,TP027;TP028,true,true,2,TP027;TP028,-1.2133,3.43,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,,0,無交易,2024-12-12,2026-12-11
+大安區,建倫里,單校整里,1,TP024 臺北市大安區仁愛國民小學,TP024,false,false,0,,,,,single_school_not_composite_eligible,985628,31,足夠,2024-12-12,2026-12-11
+大安區,建安里,單校整里,1,TP024 臺北市大安區仁愛國民小學,TP024,false,false,0,,,,,single_school_not_composite_eligible,1111707,37,足夠,2024-12-12,2026-12-11
+大安區,德安里,單校整里,1,TP024 臺北市大安區仁愛國民小學,TP024,false,false,0,,,,,single_school_not_composite_eligible,1159856,25,足夠,2024-12-12,2026-12-11
+大安區,敦安里,單校整里,1,TP024 臺北市大安區仁愛國民小學,TP024,false,false,0,,,,,single_school_not_composite_eligible,1044269,31,足夠,2024-12-12,2026-12-11
+大安區,敦煌里,單校整里,1,TP024 臺北市大安區仁愛國民小學,TP024,false,false,0,,,,,single_school_not_composite_eligible,1117387,51,足夠,2024-12-12,2026-12-11
+大安區,新龍里,含共同學區（整里共同）,2,TP020 臺北市大安區龍安國民小學；TP023 臺北市大安區建安國民小學,TP020;TP023,true,false,1,TP023,2.64,2.64,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,981787,27,足夠,2024-12-12,2026-12-11
+大安區,昌隆里,單校整里,1,TP042 臺北市中山區懷生國民小學,TP042,false,false,0,,,,,single_school_not_composite_eligible,1050289,16,足夠,2024-12-12,2026-12-11
+大安區,正聲里,單校整里,1,TP011 臺北市信義區光復國民小學,TP011,false,false,1,TP011,1.0333,1.0333,1.0333,,1132613,23,足夠,2024-12-12,2026-12-11
+大安區,民炤里,單校整里,1,TP022 臺北市大安區幸安國民小學,TP022,false,false,0,,,,,single_school_not_composite_eligible,1251178,46,足夠,2024-12-12,2026-12-11
+大安區,民輝里,含共同學區（部分鄰別）,3,TP022 臺北市大安區幸安國民小學；TP042 臺北市中山區懷生國民小學；TP050 臺北市中正區忠孝國民小學,TP022;TP042;TP050,true,true,1,TP050,2.5667,2.5667,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1104648,26,足夠,2024-12-12,2026-12-11
+大安區,永康里,單校整里,1,TP025 臺北市大安區金華國民小學,TP025,false,false,1,TP025,4.5567,4.5567,4.5567,,1286904,20,足夠,2024-12-12,2026-12-11
+大安區,法治里,含共同學區（部分鄰別）,2,TP012 臺北市信義區三興國民小學；TP023 臺北市大安區建安國民小學,TP012;TP023,true,true,2,TP012;TP023,-4.28,2.64,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,852439,26,足夠,2024-12-12,2026-12-11
+大安區,福住里,含共同學區（部分鄰別）,2,TP025 臺北市大安區金華國民小學；TP030 臺北市大安區新生國民小學,TP025;TP030,true,true,2,TP025;TP030,3.78,4.5567,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1159658,36,足夠,2024-12-12,2026-12-11
+大安區,群英里,單校整里,1,TP023 臺北市大安區建安國民小學,TP023,false,false,1,TP023,2.64,2.64,2.64,,869509,50,足夠,2024-12-12,2026-12-11
+大安區,群賢里,單校整里,1,TP023 臺北市大安區建安國民小學,TP023,false,false,1,TP023,2.64,2.64,2.64,,932667,28,足夠,2024-12-12,2026-12-11
+大安區,義安里,含共同學區（部分鄰別）,2,TP023 臺北市大安區建安國民小學；TP024 臺北市大安區仁愛國民小學,TP023;TP024,true,true,1,TP023,2.64,2.64,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1024850,46,足夠,2024-12-12,2026-12-11
+大安區,義村里,單校整里,1,TP042 臺北市中山區懷生國民小學,TP042,false,false,0,,,,,single_school_not_composite_eligible,1005929,33,足夠,2024-12-12,2026-12-11
+大安區,臥龍里,含共同學區（部分鄰別）,5,MOE333611 臺北市大安區和平實驗國民小學；TP020 臺北市大安區龍安國民小學；TP021 臺北市大安區大安國民小學；TP023 臺北市大安區建安國民小學；TP029 國立臺北教育大學實驗國民小學,MOE333611;TP020;TP021;TP023;TP029,true,true,2,TP023;TP029,2.64,2.9,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1116625,26,足夠,2024-12-12,2026-12-11
+大安區,臨江里,含共同學區（部分鄰別）,2,TP012 臺北市信義區三興國民小學；TP024 臺北市大安區仁愛國民小學,TP012;TP024,true,true,1,TP012,-4.28,-4.28,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,801444,18,足夠,2024-12-12,2026-12-11
+大安區,芳和里,單校整里,1,TP021 臺北市大安區大安國民小學,TP021,false,false,0,,,,,single_school_not_composite_eligible,789806,19,足夠,2024-12-12,2026-12-11
+大安區,華聲里,單校整里,1,TP011 臺北市信義區光復國民小學,TP011,false,false,1,TP011,1.0333,1.0333,1.0333,,954539,20,足夠,2024-12-12,2026-12-11
+大安區,虎嘯里,含共同學區（部分鄰別）,2,MOE333611 臺北市大安區和平實驗國民小學；TP021 臺北市大安區大安國民小學,MOE333611;TP021,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,868448,21,足夠,2024-12-12,2026-12-11
+大安區,誠安里,單校整里,1,TP042 臺北市中山區懷生國民小學,TP042,false,false,0,,,,,single_school_not_composite_eligible,1494987,43,足夠,2024-12-12,2026-12-11
+大安區,車層里,多校分鄰（無共同學區）,2,TP011 臺北市信義區光復國民小學；TP024 臺北市大安區仁愛國民小學,TP011;TP024,false,true,1,TP011,1.0333,1.0333,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1055990,44,足夠,2024-12-12,2026-12-11
+大安區,通化里,含共同學區（部分鄰別）,2,TP012 臺北市信義區三興國民小學；TP024 臺北市大安區仁愛國民小學,TP012;TP024,true,true,1,TP012,-4.28,-4.28,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,884824,41,足夠,2024-12-12,2026-12-11
+大安區,通安里,含共同學區（部分鄰別）,3,TP012 臺北市信義區三興國民小學；TP023 臺北市大安區建安國民小學；TP024 臺北市大安區仁愛國民小學,TP012;TP023;TP024,true,true,2,TP012;TP023,-4.28,2.64,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,905031,48,足夠,2024-12-12,2026-12-11
+大安區,錦安里,含共同學區（部分鄰別）,2,TP025 臺北市大安區金華國民小學；TP030 臺北市大安區新生國民小學,TP025;TP030,true,true,2,TP025;TP030,3.78,4.5567,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1069659,36,足夠,2024-12-12,2026-12-11
+大安區,錦泰里,單校整里,1,TP025 臺北市大安區金華國民小學,TP025,false,false,1,TP025,4.5567,4.5567,4.5567,,1108594,12,足夠,2024-12-12,2026-12-11
+大安區,錦華里,單校整里,1,TP025 臺北市大安區金華國民小學,TP025,false,false,1,TP025,4.5567,4.5567,4.5567,,1110089,34,足夠,2024-12-12,2026-12-11
+大安區,黎元里,單校整里,1,TP021 臺北市大安區大安國民小學,TP021,false,false,0,,,,,single_school_not_composite_eligible,675019,29,足夠,2024-12-12,2026-12-11
+大安區,黎和里,單校整里,1,TP021 臺北市大安區大安國民小學,TP021,false,false,0,,,,,single_school_not_composite_eligible,1026987,47,足夠,2024-12-12,2026-12-11
+大安區,黎孝里,單校整里,1,TP021 臺北市大安區大安國民小學,TP021,false,false,0,,,,,single_school_not_composite_eligible,694809,46,足夠,2024-12-12,2026-12-11
+大安區,龍圖里,含共同學區（整里共同）,2,TP022 臺北市大安區幸安國民小學；TP023 臺北市大安區建安國民小學,TP022;TP023,true,false,1,TP023,2.64,2.64,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1382275,52,足夠,2024-12-12,2026-12-11
+大安區,龍坡里,單校整里,1,TP020 臺北市大安區龍安國民小學,TP020,false,false,0,,,,,single_school_not_composite_eligible,912223,22,足夠,2024-12-12,2026-12-11
+大安區,龍安里,含共同學區（部分鄰別）,3,TP020 臺北市大安區龍安國民小學；TP025 臺北市大安區金華國民小學；TP030 臺北市大安區新生國民小學,TP020;TP025;TP030,true,true,2,TP025;TP030,3.78,4.5567,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1259788,35,足夠,2024-12-12,2026-12-11
+大安區,龍泉里,含共同學區（部分鄰別）,2,TP020 臺北市大安區龍安國民小學；TP026 臺北市大安區古亭國民小學,TP020;TP026,true,true,1,TP026,3.0233,3.0233,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,933171,39,足夠,2024-12-12,2026-12-11
+大安區,龍淵里,單校整里,1,TP029 國立臺北教育大學實驗國民小學,TP029,false,false,1,TP029,2.9,2.9,2.9,,991354,36,足夠,2024-12-12,2026-12-11
+大安區,龍生里,含共同學區（部分鄰別）,2,TP020 臺北市大安區龍安國民小學；TP029 國立臺北教育大學實驗國民小學,TP020;TP029,true,true,1,TP029,2.9,2.9,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1145092,24,足夠,2024-12-12,2026-12-11
+大安區,龍門里,含共同學區（部分鄰別）,2,TP020 臺北市大安區龍安國民小學；TP029 國立臺北教育大學實驗國民小學,TP020;TP029,true,true,1,TP029,2.9,2.9,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,953306,18,足夠,2024-12-12,2026-12-11
+大安區,龍陣里,單校整里,1,TP023 臺北市大安區建安國民小學,TP023,false,false,1,TP023,2.64,2.64,2.64,,1002183,11,足夠,2024-12-12,2026-12-11
+大安區,龍雲里,單校整里,1,TP023 臺北市大安區建安國民小學,TP023,false,false,1,TP023,2.64,2.64,2.64,,970768,18,足夠,2024-12-12,2026-12-11
+文山區,博嘉里,多校分鄰（無共同學區）,2,MOE383611 臺北市文山區博嘉實驗國民小學；TP084 臺北市文山區萬芳國民小學,MOE383611;TP084,false,true,1,TP084,-5.5233,-5.5233,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,475954,27,足夠,2024-12-12,2026-12-11
+文山區,忠順里,含共同學區（部分鄰別）,2,TP080 臺北市文山區木柵國民小學；TP083 臺北市文山區明道國民小學,TP080;TP083,true,true,1,TP083,-8.3533,-8.3533,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,569607,18,足夠,2024-12-12,2026-12-11
+文山區,指南里,含共同學區（部分鄰別）,2,MOE383612 臺北市文山區指南實驗國民小學；TP086 臺北市文山區萬興國民小學,MOE383612;TP086,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,619107,36,足夠,2024-12-12,2026-12-11
+文山區,政大里,單校整里,1,TP086 臺北市文山區萬興國民小學,TP086,false,false,0,,,,,single_school_not_composite_eligible,538622,61,足夠,2024-12-12,2026-12-11
+文山區,明義里,單校部分鄰別,1,TP083 臺北市文山區明道國民小學,TP083,false,true,1,TP083,-8.3533,-8.3533,-8.3533,,631644,16,足夠,2024-12-12,2026-12-11
+文山區,明興里,單校整里,1,TP083 臺北市文山區明道國民小學,TP083,false,false,1,TP083,-8.3533,-8.3533,-8.3533,,539005,31,足夠,2024-12-12,2026-12-11
+文山區,景仁里,多校分鄰（無共同學區）,2,TP076 臺北市文山區溪口國民小學；TP078 臺北市文山區志清國民小學,TP076;TP078,false,true,1,TP076,3.03,3.03,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,640534,21,足夠,2024-12-12,2026-12-11
+文山區,景慶里,單校整里,1,TP076 臺北市文山區溪口國民小學,TP076,false,false,1,TP076,3.03,3.03,3.03,,611317,22,足夠,2024-12-12,2026-12-11
+文山區,景東里,多校分鄰（無共同學區）,2,TP073 臺北市文山區景美國民小學；TP079 臺北市文山區景興國民小學,TP073;TP079,false,true,1,TP079,2.6167,2.6167,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,595168,38,足夠,2024-12-12,2026-12-11
+文山區,景美里,多校分鄰（無共同學區）,2,TP073 臺北市文山區景美國民小學；TP076 臺北市文山區溪口國民小學,TP073;TP076,false,true,1,TP076,3.03,3.03,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,675075,23,足夠,2024-12-12,2026-12-11
+文山區,景華里,多校分鄰（無共同學區）,2,TP078 臺北市文山區志清國民小學；TP079 臺北市文山區景興國民小學,TP078;TP079,false,true,1,TP079,2.6167,2.6167,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,700814,27,足夠,2024-12-12,2026-12-11
+文山區,景行里,單校整里,1,TP073 臺北市文山區景美國民小學,TP073,false,false,0,,,,,single_school_not_composite_eligible,832067,58,足夠,2024-12-12,2026-12-11
+文山區,木新里,多校分鄰（無共同學區）,2,TP080 臺北市文山區木柵國民小學；TP085 臺北市文山區力行國民小學,TP080;TP085,false,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,600991,36,足夠,2024-12-12,2026-12-11
+文山區,木柵里,含共同學區（部分鄰別）,2,TP080 臺北市文山區木柵國民小學；TP083 臺北市文山區明道國民小學,TP080;TP083,true,true,1,TP083,-8.3533,-8.3533,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,712664,42,足夠,2024-12-12,2026-12-11
+文山區,樟文里,單校整里,1,TP082 臺北市文山區實踐國民小學,TP082,false,false,1,TP082,-4.6233,-4.6233,-4.6233,,522190,32,足夠,2024-12-12,2026-12-11
+文山區,樟新里,單校整里,1,TP085 臺北市文山區力行國民小學,TP085,false,false,0,,,,,single_school_not_composite_eligible,521754,27,足夠,2024-12-12,2026-12-11
+文山區,樟林里,含共同學區（部分鄰別）,2,TP082 臺北市文山區實踐國民小學；TP083 臺北市文山區明道國民小學,TP082;TP083,true,true,2,TP082;TP083,-8.3533,-4.6233,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,501204,34,足夠,2024-12-12,2026-12-11
+文山區,樟樹里,含共同學區（部分鄰別）,2,TP082 臺北市文山區實踐國民小學；TP085 臺北市文山區力行國民小學,TP082;TP085,true,true,1,TP082,-4.6233,-4.6233,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,539065,17,足夠,2024-12-12,2026-12-11
+文山區,樟腳里,單校整里,1,TP085 臺北市文山區力行國民小學,TP085,false,false,0,,,,,single_school_not_composite_eligible,493353,23,足夠,2024-12-12,2026-12-11
+文山區,老泉里,單校整里,1,TP085 臺北市文山區力行國民小學,TP085,false,false,0,,,,,single_school_not_composite_eligible,,0,無交易,2024-12-12,2026-12-11
+文山區,興光里,多校分鄰（無共同學區）,2,TP088 臺北市文山區興華國民小學；TP089 臺北市文山區辛亥國民小學,TP088;TP089,false,true,2,TP088;TP089,-3.5133,-0.91,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,838915,32,足夠,2024-12-12,2026-12-11
+文山區,興安里,多校分鄰（無共同學區）,2,TP075 臺北市文山區興德國民小學；TP079 臺北市文山區景興國民小學,TP075;TP079,false,true,1,TP079,2.6167,2.6167,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,605862,34,足夠,2024-12-12,2026-12-11
+文山區,興家里,單校整里,1,TP088 臺北市文山區興華國民小學,TP088,false,false,1,TP088,-3.5133,-3.5133,-3.5133,,385634,47,足夠,2024-12-12,2026-12-11
+文山區,興得里,含共同學區（部分鄰別）,2,TP077 臺北市文山區興隆國民小學；TP088 臺北市文山區興華國民小學,TP077;TP088,true,true,2,TP077;TP088,-3.5133,-1.5967,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,561611,39,足夠,2024-12-12,2026-12-11
+文山區,興旺里,含共同學區（部分鄰別）,2,TP075 臺北市文山區興德國民小學；TP077 臺北市文山區興隆國民小學,TP075;TP077,true,true,1,TP077,-1.5967,-1.5967,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,627650,72,足夠,2024-12-12,2026-12-11
+文山區,興昌里,單校整里,1,TP089 臺北市文山區辛亥國民小學,TP089,false,false,1,TP089,-0.91,-0.91,-0.91,,632583,38,足夠,2024-12-12,2026-12-11
+文山區,興業里,含共同學區（整里共同）,2,TP075 臺北市文山區興德國民小學；TP077 臺北市文山區興隆國民小學,TP075;TP077,true,false,1,TP077,-1.5967,-1.5967,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,560827,25,足夠,2024-12-12,2026-12-11
+文山區,興泰里,多校分鄰（無共同學區）,2,TP077 臺北市文山區興隆國民小學；TP089 臺北市文山區辛亥國民小學,TP077;TP089,false,true,2,TP077;TP089,-1.5967,-0.91,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,720920,22,足夠,2024-12-12,2026-12-11
+文山區,興福里,單校整里,1,TP079 臺北市文山區景興國民小學,TP079,false,false,1,TP079,2.6167,2.6167,2.6167,,595753,21,足夠,2024-12-12,2026-12-11
+文山區,興豐里,含共同學區（部分鄰別）,2,TP074 臺北市文山區武功國民小學；TP075 臺北市文山區興德國民小學,TP074;TP075,true,true,1,TP074,-1.7067,-1.7067,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,747345,24,足夠,2024-12-12,2026-12-11
+文山區,興邦里,含共同學區（部分鄰別）,2,TP075 臺北市文山區興德國民小學；TP077 臺北市文山區興隆國民小學,TP075;TP077,true,true,1,TP077,-1.5967,-1.5967,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,714828,42,足夠,2024-12-12,2026-12-11
+文山區,華興里,單校整里,1,TP081 臺北市文山區永建國民小學,TP081,false,false,1,TP081,1.1633,1.1633,1.1633,,618235,55,足夠,2024-12-12,2026-12-11
+文山區,萬和里,單校整里,1,TP087 臺北市文山區萬福國民小學,TP087,false,false,0,,,,,single_school_not_composite_eligible,739429,16,足夠,2024-12-12,2026-12-11
+文山區,萬年里,單校整里,1,TP087 臺北市文山區萬福國民小學,TP087,false,false,0,,,,,single_school_not_composite_eligible,627011,26,足夠,2024-12-12,2026-12-11
+文山區,萬有里,多校分鄰（無共同學區）,2,TP074 臺北市文山區武功國民小學；TP078 臺北市文山區志清國民小學,TP074;TP078,false,true,1,TP074,-1.7067,-1.7067,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,669006,29,足夠,2024-12-12,2026-12-11
+文山區,萬盛里,單校整里,1,TP074 臺北市文山區武功國民小學,TP074,false,false,1,TP074,-1.7067,-1.7067,-1.7067,,665426,36,足夠,2024-12-12,2026-12-11
+文山區,萬祥里,單校整里,1,TP074 臺北市文山區武功國民小學,TP074,false,false,1,TP074,-1.7067,-1.7067,-1.7067,,668928,14,足夠,2024-12-12,2026-12-11
+文山區,萬美里,含共同學區（部分鄰別）,2,TP084 臺北市文山區萬芳國民小學；TP089 臺北市文山區辛亥國民小學,TP084;TP089,true,true,2,TP084;TP089,-5.5233,-0.91,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,556293,35,足夠,2024-12-12,2026-12-11
+文山區,萬興里,含共同學區（部分鄰別）,2,MOE383611 臺北市文山區博嘉實驗國民小學；TP086 臺北市文山區萬興國民小學,MOE383611;TP086,true,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,596433,50,足夠,2024-12-12,2026-12-11
+文山區,萬芳里,含共同學區（部分鄰別）,2,TP080 臺北市文山區木柵國民小學；TP084 臺北市文山區萬芳國民小學,TP080;TP084,true,true,1,TP084,-5.5233,-5.5233,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,678310,58,足夠,2024-12-12,2026-12-11
+文山區,萬隆里,多校分鄰（無共同學區）,2,TP078 臺北市文山區志清國民小學；TP087 臺北市文山區萬福國民小學,TP078;TP087,false,true,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,698946,39,足夠,2024-12-12,2026-12-11
+文山區,試院里,含共同學區（部分鄰別）,2,TP073 臺北市文山區景美國民小學；TP081 臺北市文山區永建國民小學,TP073;TP081,true,true,1,TP081,1.1633,1.1633,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,548351,32,足夠,2024-12-12,2026-12-11
+文山區,順興里,多校分鄰（無共同學區）,2,TP083 臺北市文山區明道國民小學；TP085 臺北市文山區力行國民小學,TP083;TP085,false,true,1,TP083,-8.3533,-8.3533,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,509184,39,足夠,2024-12-12,2026-12-11
+松山區,三民里,含共同學區（部分鄰別）,2,TP005 臺北市松山區民權國民小學；TP008 臺北市松山區健康國民小學,TP005;TP008,true,true,1,TP008,0.5667,0.5667,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,868651,62,足夠,2024-12-12,2026-12-11
+松山區,中崙里,單校整里,1,TP003 臺北市松山區敦化國民小學,TP003,false,false,1,TP003,3.7967,3.7967,3.7967,,1187767,29,足夠,2024-12-12,2026-12-11
+松山區,中正里,單校整里,1,TP003 臺北市松山區敦化國民小學,TP003,false,false,1,TP003,3.7967,3.7967,3.7967,,1073420,75,足夠,2024-12-12,2026-12-11
+松山區,中華里,含共同學區（部分鄰別）,2,TP003 臺北市松山區敦化國民小學；TP004 臺北市松山區民生國民小學,TP003;TP004,true,true,2,TP003;TP004,3.7967,10.4767,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1077873,25,足夠,2024-12-12,2026-12-11
+松山區,介壽里,多校分鄰（無共同學區）,2,TP004 臺北市松山區民生國民小學；TP008 臺北市松山區健康國民小學,TP004;TP008,false,true,2,TP004;TP008,0.5667,10.4767,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,879330,19,足夠,2024-12-12,2026-12-11
+松山區,吉仁里,單校整里,1,TP003 臺北市松山區敦化國民小學,TP003,false,false,1,TP003,3.7967,3.7967,3.7967,,835375,26,足夠,2024-12-12,2026-12-11
+松山區,吉祥里,單校整里,1,TP002 臺北市松山區西松國民小學,TP002,false,false,0,,,,,single_school_not_composite_eligible,882352,55,足夠,2024-12-12,2026-12-11
+松山區,安平里,單校整里,1,TP002 臺北市松山區西松國民小學,TP002,false,false,0,,,,,single_school_not_composite_eligible,984654,58,足夠,2024-12-12,2026-12-11
+松山區,富泰里,含共同學區（部分鄰別）,2,TP005 臺北市松山區民權國民小學；TP008 臺北市松山區健康國民小學,TP005;TP008,true,true,1,TP008,0.5667,0.5667,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,835026,43,足夠,2024-12-12,2026-12-11
+松山區,富錦里,含共同學區（整里共同）,2,TP005 臺北市松山區民權國民小學；TP007 臺北市松山區三民國民小學,TP005;TP007,true,false,0,,,,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,805282,28,足夠,2024-12-12,2026-12-11
+松山區,復勢里,單校整里,1,TP003 臺北市松山區敦化國民小學,TP003,false,false,1,TP003,3.7967,3.7967,3.7967,,912043,40,足夠,2024-12-12,2026-12-11
+松山區,復建里,單校整里,1,TP003 臺北市松山區敦化國民小學,TP003,false,false,1,TP003,3.7967,3.7967,3.7967,,899043,6,足夠,2024-12-12,2026-12-11
+松山區,復源里,單校整里,1,TP003 臺北市松山區敦化國民小學,TP003,false,false,1,TP003,3.7967,3.7967,3.7967,,921727,19,足夠,2024-12-12,2026-12-11
+松山區,復盛里,多校分鄰（無共同學區）,2,TP002 臺北市松山區西松國民小學；TP011 臺北市信義區光復國民小學,TP002;TP011,false,true,1,TP011,1.0333,1.0333,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,811565,35,足夠,2024-12-12,2026-12-11
+松山區,慈祐里,單校整里,1,TP001 臺北市松山區松山國民小學,TP001,false,false,1,TP001,-5.36,-5.36,-5.36,,963177,54,足夠,2024-12-12,2026-12-11
+松山區,敦化里,單校整里,1,TP003 臺北市松山區敦化國民小學,TP003,false,false,1,TP003,3.7967,3.7967,3.7967,,939542,22,足夠,2024-12-12,2026-12-11
+松山區,新東里,含共同學區（部分鄰別）,3,TP001 臺北市松山區松山國民小學；TP005 臺北市松山區民權國民小學；TP007 臺北市松山區三民國民小學,TP001;TP005;TP007,true,true,1,TP001,-5.36,-5.36,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,766748,38,足夠,2024-12-12,2026-12-11
+松山區,新益里,單校整里,1,TP007 臺北市松山區三民國民小學,TP007,false,false,0,,,,,single_school_not_composite_eligible,754514,23,足夠,2024-12-12,2026-12-11
+松山區,新聚里,含共同學區（部分鄰別）,2,TP002 臺北市松山區西松國民小學；TP010 臺北市信義區興雅國民小學,TP002;TP010,true,true,1,TP010,-2.62,-2.62,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,777218,39,足夠,2024-12-12,2026-12-11
+松山區,東光里,單校整里,1,TP002 臺北市松山區西松國民小學,TP002,false,false,0,,,,,single_school_not_composite_eligible,826710,34,足夠,2024-12-12,2026-12-11
+松山區,東勢里,單校整里,1,TP004 臺北市松山區民生國民小學,TP004,false,false,1,TP004,10.4767,10.4767,10.4767,,1249837,28,足夠,2024-12-12,2026-12-11
+松山區,東昌里,單校整里,1,TP004 臺北市松山區民生國民小學,TP004,false,false,1,TP004,10.4767,10.4767,10.4767,,914218,12,足夠,2024-12-12,2026-12-11
+松山區,東榮里,單校整里,1,TP005 臺北市松山區民權國民小學,TP005,false,false,0,,,,,single_school_not_composite_eligible,913310,46,足夠,2024-12-12,2026-12-11
+松山區,松基里,多校分鄰（無共同學區）,2,TP003 臺北市松山區敦化國民小學；TP006 臺北市松山區民族國民小學,TP003;TP006,false,true,2,TP003;TP006,0.15,3.7967,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,1148182,24,足夠,2024-12-12,2026-12-11
+松山區,民有里,單校整里,1,TP006 臺北市松山區民族國民小學,TP006,false,false,1,TP006,0.15,0.15,0.15,,884137,62,足夠,2024-12-12,2026-12-11
+松山區,民福里,含共同學區（部分鄰別）,2,TP006 臺北市松山區民族國民小學；TP040 臺北市中山區五常國民小學,TP006;TP040,true,true,1,TP006,0.15,0.15,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,736432,34,足夠,2024-12-12,2026-12-11
+松山區,福成里,單校整里,1,TP003 臺北市松山區敦化國民小學,TP003,false,false,1,TP003,3.7967,3.7967,3.7967,,1044150,8,足夠,2024-12-12,2026-12-11
+松山區,精忠里,含共同學區（部分鄰別）,2,TP004 臺北市松山區民生國民小學；TP006 臺北市松山區民族國民小學,TP004;TP006,true,true,2,TP004;TP006,0.15,10.4767,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,911747,18,足夠,2024-12-12,2026-12-11
+松山區,美仁里,單校整里,1,TP003 臺北市松山區敦化國民小學,TP003,false,false,1,TP003,3.7967,3.7967,3.7967,,1042155,23,足夠,2024-12-12,2026-12-11
+松山區,自強里,單校整里,1,TP008 臺北市松山區健康國民小學,TP008,false,false,1,TP008,0.5667,0.5667,0.5667,,872434,41,足夠,2024-12-12,2026-12-11
+松山區,莊敬里,單校整里,1,TP007 臺北市松山區三民國民小學,TP007,false,false,0,,,,,single_school_not_composite_eligible,652690,26,足夠,2024-12-12,2026-12-11
+松山區,鵬程里,含共同學區（部分鄰別）,2,TP002 臺北市松山區西松國民小學；TP008 臺北市松山區健康國民小學,TP002;TP008,true,true,1,TP008,0.5667,0.5667,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,997413,11,足夠,2024-12-12,2026-12-11
+松山區,龍田里,含共同學區（部分鄰別）,2,TP004 臺北市松山區民生國民小學；TP008 臺北市松山區健康國民小學,TP004;TP008,true,true,2,TP004;TP008,0.5667,10.4767,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,873053,45,足夠,2024-12-12,2026-12-11
+萬華區,仁德里,單校整里,1,TP069 臺北市萬華區老松國民小學,TP069,false,false,1,TP069,-1.47,-1.47,-1.47,,766864,23,足夠,2024-12-12,2026-12-11
+萬華區,保德里,單校整里,1,TP063 臺北市萬華區東園國民小學,TP063,false,false,1,TP063,-9.0733,-9.0733,-9.0733,,596004,6,足夠,2024-12-12,2026-12-11
+萬華區,全德里,多校分鄰（無共同學區）,2,TP065 臺北市萬華區西園國民小學；TP066 臺北市萬華區萬大國民小學,TP065;TP066,false,true,2,TP065;TP066,-3.8967,-2.9667,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,622049,16,足夠,2024-12-12,2026-12-11
+萬華區,凌霄里,多校分鄰（無共同學區）,2,TP045 臺北市中正區螢橋國民小學；TP061 臺北市萬華區新和國民小學,TP045;TP061,false,true,2,TP045;TP061,-6.83,-5.18,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,728251,30,足夠,2024-12-12,2026-12-11
+萬華區,和平里,單校整里,1,TP064 臺北市萬華區大理國民小學,TP064,false,false,1,TP064,-19.2333,-19.2333,-19.2333,,876074,49,足夠,2024-12-12,2026-12-11
+萬華區,和德里,單校整里,1,TP064 臺北市萬華區大理國民小學,TP064,false,false,1,TP064,-19.2333,-19.2333,-19.2333,,447492,26,足夠,2024-12-12,2026-12-11
+萬華區,壽德里,單校整里,1,TP066 臺北市萬華區萬大國民小學,TP066,false,false,1,TP066,-3.8967,-3.8967,-3.8967,,533637,13,足夠,2024-12-12,2026-12-11
+萬華區,孝德里,單校整里,1,TP065 臺北市萬華區西園國民小學,TP065,false,false,1,TP065,-2.9667,-2.9667,-2.9667,,668986,11,足夠,2024-12-12,2026-12-11
+萬華區,富民里,單校整里,1,TP069 臺北市萬華區老松國民小學,TP069,false,false,1,TP069,-1.47,-1.47,-1.47,,767660,28,足夠,2024-12-12,2026-12-11
+萬華區,富福里,多校分鄰（無共同學區）,3,TP048 臺北市中正區南門國民小學；TP069 臺北市萬華區老松國民小學；TP070 臺北市萬華區龍山國民小學,TP048;TP069;TP070,false,true,1,TP069,-1.47,-1.47,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,583265,20,足夠,2024-12-12,2026-12-11
+萬華區,忠德里,單校整里,1,TP065 臺北市萬華區西園國民小學,TP065,false,false,1,TP065,-2.9667,-2.9667,-2.9667,,536973,13,足夠,2024-12-12,2026-12-11
+萬華區,忠貞里,多校分鄰（無共同學區）,2,TP061 臺北市萬華區新和國民小學；TP066 臺北市萬華區萬大國民小學,TP061;TP066,false,true,2,TP061;TP066,-5.18,-3.8967,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,624490,31,足夠,2024-12-12,2026-12-11
+萬華區,新和里,單校整里,1,TP061 臺北市萬華區新和國民小學,TP061,false,false,1,TP061,-5.18,-5.18,-5.18,,609548,44,足夠,2024-12-12,2026-12-11
+萬華區,新安里,單校整里,1,TP061 臺北市萬華區新和國民小學,TP061,false,false,1,TP061,-5.18,-5.18,-5.18,,646738,31,足夠,2024-12-12,2026-12-11
+萬華區,新忠里,含共同學區（部分鄰別）,2,MOE353603 臺北市中正區忠義實驗國民小學；TP061 臺北市萬華區新和國民小學,MOE353603;TP061,true,true,1,TP061,-5.18,-5.18,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,659978,9,足夠,2024-12-12,2026-12-11
+萬華區,新起里,多校分鄰（無共同學區）,2,TP068 臺北市萬華區西門國民小學；TP069 臺北市萬華區老松國民小學,TP068;TP069,false,true,2,TP068;TP069,-1.47,-1.2067,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,802390,40,足夠,2024-12-12,2026-12-11
+萬華區,日善里,單校整里,1,TP065 臺北市萬華區西園國民小學,TP065,false,false,1,TP065,-2.9667,-2.9667,-2.9667,,533528,7,足夠,2024-12-12,2026-12-11
+萬華區,日祥里,含共同學區（部分鄰別）,3,TP061 臺北市萬華區新和國民小學；TP063 臺北市萬華區東園國民小學；TP066 臺北市萬華區萬大國民小學,TP061;TP063;TP066,true,true,3,TP061;TP063;TP066,-9.0733,-3.8967,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,518695,17,足夠,2024-12-12,2026-12-11
+萬華區,柳鄉里,單校整里,1,TP070 臺北市萬華區龍山國民小學,TP070,false,false,0,,,,,single_school_not_composite_eligible,416963,17,足夠,2024-12-12,2026-12-11
+萬華區,榮德里,單校整里,1,TP063 臺北市萬華區東園國民小學,TP063,false,false,1,TP063,-9.0733,-9.0733,-9.0733,,567032,15,足夠,2024-12-12,2026-12-11
+萬華區,福星里,單校整里,1,TP071 臺北市萬華區福星國民小學,TP071,false,false,1,TP071,-2.3467,-2.3467,-2.3467,,819218,75,足夠,2024-12-12,2026-12-11
+萬華區,福音里,單校整里,1,TP069 臺北市萬華區老松國民小學,TP069,false,false,1,TP069,-1.47,-1.47,-1.47,,766860,67,足夠,2024-12-12,2026-12-11
+萬華區,糖廍里,多校分鄰（無共同學區）,2,TP064 臺北市萬華區大理國民小學；TP070 臺北市萬華區龍山國民小學,TP064;TP070,false,true,1,TP064,-19.2333,-19.2333,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,499619,10,足夠,2024-12-12,2026-12-11
+萬華區,綠堤里,單校整里,1,TP064 臺北市萬華區大理國民小學,TP064,false,false,1,TP064,-19.2333,-19.2333,-19.2333,,550966,7,足夠,2024-12-12,2026-12-11
+萬華區,興德里,單校整里,1,TP066 臺北市萬華區萬大國民小學,TP066,false,false,1,TP066,-3.8967,-3.8967,-3.8967,,462758,21,足夠,2024-12-12,2026-12-11
+萬華區,菜園里,含共同學區（部分鄰別）,3,TP068 臺北市萬華區西門國民小學；TP069 臺北市萬華區老松國民小學；TP070 臺北市萬華區龍山國民小學,TP068;TP069;TP070,true,true,2,TP068;TP069,-1.47,-1.2067,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,700042,56,足夠,2024-12-12,2026-12-11
+萬華區,華中里,單校整里,1,TP063 臺北市萬華區東園國民小學,TP063,false,false,1,TP063,-9.0733,-9.0733,-9.0733,,518348,14,足夠,2024-12-12,2026-12-11
+萬華區,華江里,單校整里,1,TP067 臺北市萬華區華江國民小學,TP067,false,false,1,TP067,-9.2267,-9.2267,-9.2267,,503723,34,足夠,2024-12-12,2026-12-11
+萬華區,萬壽里,含共同學區（部分鄰別）,2,TP068 臺北市萬華區西門國民小學；TP071 臺北市萬華區福星國民小學,TP068;TP071,true,true,2,TP068;TP071,-2.3467,-1.2067,,multi_school_li_no_single_value_use_neighborhood_or_school_layer,656384,37,足夠,2024-12-12,2026-12-11
+萬華區,西門里,單校整里,1,TP068 臺北市萬華區西門國民小學,TP068,false,false,1,TP068,-1.2067,-1.2067,-1.2067,,756795,26,足夠,2024-12-12,2026-12-11
+萬華區,銘德里,單校整里,1,TP063 臺北市萬華區東園國民小學,TP063,false,false,1,TP063,-9.0733,-9.0733,-9.0733,,518464,14,足夠,2024-12-12,2026-12-11
+萬華區,錦德里,單校整里,1,TP065 臺北市萬華區西園國民小學,TP065,false,false,1,TP065,-2.9667,-2.9667,-2.9667,,517121,17,足夠,2024-12-12,2026-12-11
+萬華區,雙園里,單校整里,1,TP062 臺北市萬華區雙園國民小學,TP062,false,false,0,,,,,single_school_not_composite_eligible,634857,19,足夠,2024-12-12,2026-12-11
+萬華區,青山里,單校整里,1,TP070 臺北市萬華區龍山國民小學,TP070,false,false,0,,,,,single_school_not_composite_eligible,630136,31,足夠,2024-12-12,2026-12-11
+萬華區,頂碩里,單校整里,1,TP062 臺北市萬華區雙園國民小學,TP062,false,false,0,,,,,single_school_not_composite_eligible,647806,19,足夠,2024-12-12,2026-12-11
+萬華區,騰雲里,單校整里,1,TP045 臺北市中正區螢橋國民小學,TP045,false,false,1,TP045,-6.83,-6.83,-6.83,,660884,22,足夠,2024-12-12,2026-12-11
